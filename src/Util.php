@@ -14,15 +14,15 @@ class Util
      * @return array
      */
     public function extend($regexes, $extensions) {
-        $margedRegexes = [];
+        $mergedRegexes = [];
         foreach ($regexes as $key => $item) {
-            if (isset($extensions[$key]) && count($extensions[$key]) % 2 === 0) {
-                $margedRegexes[$key] = array_merge($extensions[$key], $regexes[$key]);
+            if (isset($extensions[$key]) && is_array($extensions[$key]) && count($extensions[$key]) % 2 === 0) {
+                $mergedRegexes[$key] = array_merge($extensions[$key], $regexes[$key]);
             } else {
-                $margedRegexes[$key] = $regexes[$key];
+                $mergedRegexes[$key] = $regexes[$key];
             }
         }
-        return $margedRegexes;
+        return $mergedRegexes;
     }
 
     /**

@@ -1,0 +1,7 @@
+{
+    "version": "1.0.42",
+    "license": "MIT",
+    "files": {
+        "src/ua-parser.js": "2927d75d18d1e666027f5d6762f73b3a99639d4676e7f464a862873d6eafe2f6"
+    }
+}

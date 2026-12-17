@@ -1,0 +1,40 @@
+name: Check upstream rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ['1.x', '2.x']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          tools: composer:v2
+          coverage: none
+      - run: composer install --no-interaction --prefer-dist
+      - name: Fetch the newest stable tag in this branch's major version
+        run: |
+          version=$(node tools/upstream.mjs --latest)
+          curl --fail --location --retry 3 "https://codeload.github.com/faisalman/ua-parser-js/tar.gz/refs/tags/$version" -o "$RUNNER_TEMP/ua.tar.gz"
+          tar -xzf "$RUNNER_TEMP/ua.tar.gz" -C "$RUNNER_TEMP"
+          node tools/import.mjs "$RUNNER_TEMP/ua-parser-js-$version" --update
+      - run: composer test
+      - run: git diff --binary > "$RUNNER_TEMP/rules.patch"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rules-${{ matrix.branch }}
+          path: ${{ runner.temp }}/rules.patch

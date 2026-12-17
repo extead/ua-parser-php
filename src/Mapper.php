@@ -2,108 +2,57 @@
 
 namespace Extead\UAParser;
 
-/**
- * Class Mapper
- * @package Extead\UAParser
- */
 class Mapper
 {
-    /**
-     * @var Util
-     */
-    private $util;
-
-    /**
-     * Mapper constructor.
-     */
-    public function __construct()
-    {
-        $this->util = new Util();
-    }
-
-    /**
-     * @param $rItem
-     * @param $ua
-     * @param $arrays
-     */
     public function rgx(&$rItem, $ua, $arrays)
     {
-        $i = 0;
+        for ($i = 0, $size = count($arrays); $i < $size; $i += 2) {
+            foreach ($arrays[$i] as $pattern) {
+                if (!preg_match($pattern, (string) $ua, $matches)) {
+                    continue;
+                }
 
-        $matches = false;
-
-        while ($i < count($arrays) && !$matches) {
-            $regex = $arrays[$i];
-            $props = $arrays[$i + 1];
-            $j = $k = 0;
-
-            while ($j < count($regex) && !$matches) {
-                preg_match($regex[$j++], $ua, $matches);
-
-                if ($matches) {
-                    for ($p = 0; $p < count($props); $p++) {
-                        ++$k;
-                        $match = isset($matches[$k]) ? $matches[$k] : null;
-                        $q = $props[$p];
-
-                        if (is_array($q)) {
-                            if (count($q) == 2) {
-                                if (is_callable($q[1])) {
-                                    $rItem[$q[0]] = $q[1]($match);
-                                } else {
-                                    $rItem[$q[0]] = $q[1];
-                                }
-                            } elseif (count($q) == 3) {
-                                if (is_callable($q[1]) && !$this->isRegularExpression($q[1])) {
-                                    $rItem[$q[0]] = ($match) ? $q[1]($match, $q[2]) : null;
-                                } else {
-                                    $rItem[$q[0]] = ($match) ? preg_replace($q[1], $q[2], $match) : null;
-                                }
-                            } elseif (count($q) == 4) {
-                                $rItem[$q[0]] = $match ? $q[3](preg_replace($q[1], $q[2], $match)) : null;
-                            }
-                        } else {
-                            $rItem[$q] = $match ? $match : null;
-                        }
+                foreach ($arrays[$i + 1] as $index => $property) {
+                    $value = isset($matches[$index + 1]) ? $matches[$index + 1] : null;
+                    if (is_array($property)) {
+                        $rItem[$property[0]] = $this->transform($property, $value);
+                    } else {
+                        $rItem[$property] = $value === '' ? null : $value;
                     }
                 }
+                return;
             }
-            $i += 2;
         }
     }
 
-    /**
-     * @param $str
-     * @param $map
-     * @return int|null|string
-     */
+    private function transform($property, $value)
+    {
+        $operation = $property[1];
+        if (count($property) === 2) {
+            return is_callable($operation) ? $operation($value) : $operation;
+        }
+        if ($value === null || $value === '') {
+            return null;
+        }
+        if (count($property) === 3 && is_callable($operation)) {
+            return $operation($value, $property[2]);
+        }
+        $result = preg_replace($operation, $property[2], $value);
+        return isset($property[3]) ? $property[3]($result) : $result;
+    }
+
     public function str($str, $map)
     {
-        foreach ($map as $key => $item) {
-            if (is_array($item) && count($item) > 0) {
-                for ($j = 0; $j < count($item); $j++) {
-                    if ($this->util->has($item[$j], $str)) {
-                        return ($key === UAParser::UNKNOWN) ? null : $key;
-                    }
+        foreach ($map as $key => $items) {
+            if ($key === '*') {
+                continue;
+            }
+            foreach ((array) $items as $item) {
+                if (stripos($str, $item) !== false) {
+                    return $key === UAParser::UNKNOWN ? null : (string) $key;
                 }
-            } elseif ($this->util->has($item, $str)) {
-                return ($key === UAParser::UNKNOWN) ? null : $key;
             }
         }
-        return $str;
+        return array_key_exists('*', $map) ? $map['*'] : $str;
     }
-
-    /**
-     * @param $string
-     * @return bool
-     */
-    protected function isRegularExpression($string)
-    {
-        set_error_handler(function () {
-        }, E_WARNING);
-        $isRegularExpression = preg_match($string, "") !== FALSE;
-        restore_error_handler();
-        return $isRegularExpression;
-    }
-
 }
