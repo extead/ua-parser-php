@@ -1,0 +1,11 @@
+{
+    "version": "2.0.11",
+    "license": "AGPL-3.0-or-later",
+    "files": {
+        "src/main/ua-parser.js": "d35ed68e520a35afc6834d71b14befd637cb23bd7abfbb2c2af24c51b12ce609",
+        "src/extensions/ua-parser-extensions.js": "e37e108e5bc5a45c6ff2029230f3b7b089b2c83ccf687ade0bdea1764ac6f476",
+        "src/enums/ua-parser-enums.js": "58a92acbd4665cddfc1f6ca0a407cca9de14f4129ec3a28ab50cbdea1635f4fb",
+        "src/bot-detection/bot-detection.js": "01549d848a9662c7dee6f7e4cc7601d26195e0d8267ef1fe3f4b5ef4d65f4132",
+        "test/data/ua-ch/headers.js": "6db7d58d9d24a8eba68ada913932deb788aacca2601468bce0359e0ad9b8b8e4"
+    }
+}

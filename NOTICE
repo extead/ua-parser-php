@@ -1,5 +1,25 @@
+ua-parser-php 2.x
+Copyright (c) 2017-2026 Maxim Perfilev
+Distributed under AGPL-3.0-or-later. See LICENSE for the full terms.
+
+UAParser.js 2.x, Copyright (c) 2012-2026 Faisal Salman <f@faisalman.com>
+https://github.com/faisalman/ua-parser-js
+AGPL-3.0-or-later
+
+On 2026-12-17 the UAParser.js rules, extensions, bot lists and test cases
+were converted for PHP and PCRE. Mapping and HTTP Client Hints handling
+were adapted to the PHP API. See upstream.json for source hashes.
+
+Earlier MIT-licensed code
+-------------------------
+
+The following MIT notice applies only to portions incorporated from
+ua-parser-php 1.x and UAParser.js 1.x. The 2.x package as a whole is
+distributed under AGPL-3.0-or-later.
+
 MIT License
 
+Copyright (c) 2017-2026 Maxim Perfilev
 Copyright (c) 2012-2025 Faisal Salman <<f@faisalman.com>>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

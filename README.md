@@ -1,17 +1,23 @@
-# ua-parser-php
+# ua-parser-php 2.x
 
-Parse a User-Agent string into browser, engine, operating system, device and CPU
-information. The library uses the MIT-licensed rules from
-[UAParser.js 1.0.42](https://github.com/faisalman/ua-parser-js/tree/1.0.42).
-All matching runs in PHP. No JavaScript runtime or network access is required.
+A PHP 8.2+ port of the server-side parsing rules from
+[UAParser.js 2.0.11](https://github.com/faisalman/ua-parser-js/tree/2.0.11).
+It parses User-Agent strings and HTTP Client Hints and includes optional
+rules for bots, email clients, vehicles and other clients. No Node.js
+runtime or network access is required to parse requests.
+
+The 2.x package is licensed under [AGPL-3.0-or-later](LICENSE).
+[NOTICE](NOTICE) includes attribution and the MIT terms for earlier code.
+The separate 1.x branch follows the MIT upstream releases
+and is available under GPL-2.0-only OR MIT. Keep all 2.x-derived code,
+data and tests on this branch.
 
 ## Installation
 
-```sh
-composer require extead/ua-parser-php
-```
+For a tagged 2.x release, use `composer require extead/ua-parser-php:^2.0`.
+For a local checkout, run `composer install` at the repository root.
 
-## Usage
+## Parsing requests
 
 ```php
 <?php
@@ -20,81 +26,100 @@ require 'vendor/autoload.php';
 
 use Extead\UAParser\UAParser;
 
-$ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-    . '(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.2849.46';
+$parser = UAParser::fromHeaders([
+    'User-Agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+        . '(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36',
+    'Sec-CH-UA-Platform' => '"Windows"',
+    'Sec-CH-UA-Platform-Version' => '"15.0.0"',
+]);
 
-$parser = new UAParser($ua);
 $result = $parser->getResult();
-
-echo $result['browser']['name'];  // Edge
-echo $result['browser']['major']; // 130
-echo $result['engine']['name'];   // Blink
-
-// Reuse the parser for another request.
-$browser = $parser->setUA('Firefox/132.0')->getBrowser();
+echo $result['os']['version']; // 11
 ```
 
-With no argument, the constructor reads `$_SERVER['HTTP_USER_AGENT']` if present.
-Pass an empty string to explicitly parse an empty value. Missing fields are
-`null`. You can also call `getUA()`, `getEngine()`, `getOS()`, `getDevice()`
-and `getCPU()` individually.
+Pass `$_SERVER` or an array of string-valued HTTP headers to `fromHeaders()`.
+For UA-only parsing use `new UAParser($ua)`. With no arguments the constructor
+uses `$_SERVER['HTTP_USER_AGENT']` or an empty string. The parser removes
+leading whitespace and limits the UA to 500 bytes.
 
-## Upgrading from the 0.7.14 rules
+`getResult()` returns an array with `ua`, `browser`, `engine`, `os`, `device`
+and `cpu`. Individual getters such as `getDevice()` return the same data.
+Missing fields are null. `withClientHints($headers)` returns a copy with
+hints applied. Reusing a parser through `setUA($ua)` clears the old hints.
 
-- The result keys stay the same. Some names and classifications have changed,
-  including Blink detection for Chromium browsers. Mapped Windows versions
-  such as `'10'` are strings.
-- For inputs longer than 500 bytes, the constructor and `setUA()` remove leading
-  whitespace and keep the first 500 bytes. `getUA()` returns this bounded value.
-- Detection uses only the supplied string. Browsers may omit the device model
-  or report a fixed OS version. For example, Windows NT 10.0 can also appear
-  on Windows 11.
-
-## Custom rules
-
-An extension supplies alternating lists of PCRE patterns and capture mappings.
-Custom rules take priority for that parser instance. Use trusted rules only.
+## Bots and extensions
 
 ```php
-$extensions = [
-    'browser' => [
-        ['~ExampleApp/([0-9.]+)~i'],
-        ['version', ['name', 'Example App']],
-    ],
-];
-$parser = new UAParser('ExampleApp/3.2', $extensions);
+$parser = new UAParser('GPTBot/1.0', 'Bots');
+$parser->getBrowser()['type']; // crawler
+$parser->isBot();              // true
+$parser->isAICrawler();        // true
+$parser->isAIAssistant();      // false
 ```
 
-## Development
+The three boolean helpers inspect the UA independently of enabled extensions.
+Use `Bots` to include CLIs, Fetchers, Crawlers and Libraries in normal results.
+Other named extensions are `Emails`, `InApps`, `MediaPlayers`, `ExtraDevices`
+and `Vehicles`. Call `useExtension('Emails')` to add another group. Later
+groups take priority. Client-supplied headers cannot verify a bot's identity.
 
-Run the test suite in Docker from the repository root.
+Custom extensions accept pairs of PCRE pattern lists and capture mappings.
+Only load rules from trusted code.
+
+```php
+$parser->useExtension([
+    'browser' => [
+        ['~ExampleApp/([0-9.]+)~'],
+        ['version', ['name', 'Example App']],
+    ],
+]);
+```
+
+## Migrating from 1.x
+
+The parser is final and typed. Pass extensions as the second constructor
+argument. Use closures or callable arrays for custom callbacks. Strings in
+two-element mappings are literal values. The old internal Util class and
+legacy property constants were removed. Browser results now include
+`type`. Names can change, for example to Mobile Chrome, macOS or Chrome OS.
+Browser-only JavaScript feature checks that need navigator or the DOM are
+outside the scope of the PHP parser.
+
+## Development
 
 ```sh
 docker run --rm -v "$PWD:/app" -w /app composer:2 install
 docker run --rm -v "$PWD:/app" -w /app composer:2 test
 ```
 
-To regenerate the rules and five fixture sets, run the following with Node.js
-and a local checkout of the upstream 1.0.42 tag.
+The rule generator and weekly update workflow live in the separate
+`ua-parser-php-tools` repository. Use its matching `2.x` branch.
+[upstream.json](upstream.json) pins the upstream version, license and
+source hashes. The generated files are committed here. Only PHP and
+Composer are needed to run the test suite.
 
-```sh
-node tools/import.mjs /path/to/ua-parser-js
-```
+## Browser-only detection
 
-The importer executes the pinned table definitions. For a new release, review
-the source, license, regex syntax and transformations before updating the SHA-256
-in `tools/upstream.json`. Regenerate, inspect the diff and rerun the tests.
-The upstream copyright and license are in [LICENSE-UAParser.md](LICENSE-UAParser.md).
+Use `UAParser::parseBrowser($ua)` for a single string without Client Hints
+or extensions. It returns the same four fields as `(new UAParser($ua))->getBrowser()`.
+Both APIs recognize a limited set of complete standard layouts in one
+PCRE match. All other inputs follow the upstream rule order. The importer
+generates `src/BrowserMatcher.php` alongside `src/Rules.php`. On 64-bit PHP, the generated matcher
+splits the UA into ASCII words, looks up precomputed masks for common words
+and scans unfamiliar words with an Aho-Corasick automaton. Each bit selects
+a group of candidate expressions. PCRE checks candidates in the original
+order and returns captures from the first match. On 32-bit PHP, or with
+custom browser rules, the parser uses the ordered mapper. No UA strings
+are cached.
 
-## Release lines
+## Full parser performance
 
-This is the 1.x line (GPL-2.0-only OR MIT). It follows MIT-licensed 1.x
-upstream releases. Keep AGPL-derived changes on the separate PHP 8.2+ 2.x
-line. Never merge that branch back here.
+On 64-bit PHP, `getResult()` shares one candidate mask across device, OS,
+engine and CPU rules. Bot detection can reuse it for the same input.
+`setUA()` clears the mask. Custom rules keep their original precedence.
+For certain complete standard layouts without extensions or Client Hints,
+the parser derives hardware fields directly after validating the browser
+layout. The OS and engine still use their regular rules.
 
-The weekly rules workflow must be present on the default GitHub branch
-and both release branches must exist on GitHub. It checks each major
-separately and produces a tested patch for review without pushing changes.
-For a newer trusted tag use `node tools/import.mjs /path/to/checkout --update`.
-This executes upstream JavaScript and updates `tools/upstream.json`.
-Review changes to the license and generated files before merging.
+Performance comparisons live in the separate `ua-parser-php-benchmarks`
+repository. Place it beside this checkout to benchmark the current source.

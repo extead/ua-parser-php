@@ -68,7 +68,8 @@
         "expect": {
             "name": "Alipay",
             "version": "10.2.51.7100",
-            "major": "10"
+            "major": "10",
+            "type": "inapp"
         }
     },
     {
@@ -77,7 +78,17 @@
         "expect": {
             "name": "Alipay",
             "version": "10.3.50.9999",
-            "major": "10"
+            "major": "10",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Aloha",
+        "ua": "Mozilla/5.0 (iPad; CPU iPhone OS 19_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Version/19.0 Safari/605.1.15 AlohaBrowser/7.5.1",
+        "expect": {
+            "name": "Aloha",
+            "version": "7.5.1",
+            "major": "7"
         }
     },
     {
@@ -126,24 +137,6 @@
         }
     },
     {
-        "desc": "Android Browser on Samsung S6 (SM-G925F)",
-        "ua": "Mozilla/5.0 (Linux; Android 5.0.2; SAMSUNG SM-G925F Build/LRX22G) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/3.0 Chrome/38.0.2125.102 Mobile Safari/537.36",
-        "expect": {
-            "name": "Samsung Internet",
-            "version": "3.0",
-            "major": "3"
-        }
-    },
-    {
-        "desc": "Sailfish Browser",
-        "ua": "Mozilla/5.0 (Linux; U; Sailfish 3.0; Mobile; rv:45.0) Gecko/45.0 Firefox/45.0 SailfishBrowser/1.0",
-        "expect": {
-            "name": "Sailfish Browser",
-            "version": "1.0",
-            "major": "1"
-        }
-    },
-    {
         "desc": "Arora",
         "ua": "Mozilla/5.0 (Windows; U; Windows NT 5.1; de-CH) AppleWebKit/523.15 (KHTML, like Gecko, Safari/419.3) Arora/0.2",
         "expect": {
@@ -153,12 +146,21 @@
         }
     },
     {
+        "desc": "Atlas",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Atlas/1.0",
+        "expect": {
+            "name": "Atlas",
+            "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
         "desc": "Avant",
         "ua": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0; GTB5; Avant Browser; .NET CLR 1.1.4322; .NET CLR 2.0.50727)",
         "expect": {
             "name": "Avant",
-            "version": "undefined",
-            "major": "undefined"
+            "version": null,
+            "major": null
         }
     },
     {
@@ -177,6 +179,15 @@
             "name": "AVG Secure Browser",
             "version": "72.0.719.123",
             "major": "72"
+        }
+    },
+    {
+        "desc": "Avira Secure Browser",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36 Avira/129.0.0.0",
+        "expect": {
+            "name": "Avira Secure Browser",
+            "version": "129.0.0.0",
+            "major": "129"
         }
     },
     {
@@ -243,6 +254,60 @@
         }
     },
     {
+        "desc": "Basilisk",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:55.0) Gecko/20100101 Goanna/4.0 Firefox/55.0 Basilisk/20171113",
+        "expect": {
+            "name": "Basilisk",
+            "version": "20171113",
+            "major": "20171113"
+        }
+    },
+    {
+        "desc": "Bertina Browser on Linux",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Bertina/158.0.0.0 Safari/537.36",
+        "expect": {
+            "name": "Bertina",
+            "version": "158.0.0.0",
+            "major": "158"
+        }
+    },
+    {
+        "desc": "Bertina Browser on Windows",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Bertina/158.0.0.0 Safari/537.36",
+        "expect": {
+            "name": "Bertina",
+            "version": "158.0.0.0",
+            "major": "158"
+        }
+    },
+    {
+        "desc": "Bertina Browser on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Bertina/158.0.0.0 Mobile Safari/537.36",
+        "expect": {
+            "name": "Bertina",
+            "version": "158.0.0.0",
+            "major": "158"
+        }
+    },
+    {
+        "desc": "Bing",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/605.1.15 BingSapphire/31.8.430522001",
+        "expect": {
+            "name": "Bing",
+            "version": "31.8.430522001",
+            "major": "31"
+        }
+    },
+    {
+        "desc": "Bing",
+        "ua": "Mozilla/5.0 (Linux; Android 9; MIX 2 Build/PKQ1.190118.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4893.0 Mobile Safari/537.36 BingWeb/6.9.12",
+        "expect": {
+            "name": "Bing",
+            "version": "6.9.12",
+            "major": "6"
+        }
+    },
+    {
         "desc": "Blazer",
         "ua": "Mozilla/4.0 (compatible; MSIE 6.0; Windows 98; PalmSource/hspr-H102; Blazer/4.0) 16;320x320",
         "expect": {
@@ -270,6 +335,42 @@
         }
     },
     {
+        "desc": "Brave",
+        "ua": "Mozilla/5.0 (Linux; Android 11; SM-T870) AppleWebKit/537.36 (KHTML, like Gecko) Brave Chrome/88.0.4324.96 Safari/537.36",
+        "expect": {
+            "name": "Brave",
+            "version": "88.0.4324.96",
+            "major": "88"
+        }
+    },
+    {
+        "desc": "Brave",
+        "ua": "Mozilla/5.0 (Linux; Android 11; Samsung Galaxy F62 SM-E625F Build/SME625F512091028;) AppleWebKit/537.36 (KHTML, like Gecko) Brave/1.75.110 Mobile Safari/537.36",
+        "expect": {
+            "name": "Brave",
+            "version": "1.75.110",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Brave Browser",
+        "ua": "Brave/4.5.16 CFNetwork/893.13.1 Darwin/17.3.0 (x86_64)",
+        "expect": {
+            "name": "Brave",
+            "version": "4.5.16",
+            "major": "4"
+        }
+    },
+    {
+        "desc": "Brave on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4.2 Mobile/15E148 Safari/604.1 Brave",
+        "expect": {
+            "name": "Brave",
+            "version": "26.4.2",
+            "major": "26"
+        }
+    },
+    {
         "desc": "Camino",
         "ua": "Mozilla/5.0 (Macintosh; U; PPC Mac OS X 10.4; en; rv:1.9.0.19) Gecko/2011091218 Camino/2.0.9 (like Firefox/3.0.19)",
         "expect": {
@@ -288,12 +389,49 @@
         }
     },
     {
+        "desc": "ChatGPT",
+        "ua": "ChatGPT/1.2024.348 (iOS 16.7.12; iPhone10,5; build 12643679358)",
+        "expect": {
+            "name": "ChatGPT",
+            "version": "1.2024.348",
+            "major": "1"
+        }
+    },
+    {
         "desc": "Chimera",
         "ua": "Mozilla/5.0 (Macintosh; U; PPC Mac OS X; pl-PL; rv:1.0.1) Gecko/20021111 Chimera/0.6",
         "expect": {
             "name": "Chimera",
             "version": "0.6",
             "major": "0"
+        }
+    },
+    {
+        "desc": "Chrome Headless",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome Safari/537.36",
+        "expect": {
+            "name": "Chrome Headless",
+            "version": null,
+            "major": null
+        }
+    },
+    {
+        "desc": "Chrome Headless",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/60.0.3112.113 Safari/537.36",
+        "expect": {
+            "name": "Chrome Headless",
+            "version": "60.0.3112.113",
+            "major": "60"
+        }
+    },
+    {
+        "desc": "Chrome WebView",
+        "ua": "Mozilla/5.0 (Linux; Android 5.1.1; Nexus 5 Build/LMY48B; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/43.0.2357.65 Mobile Safari/537.36",
+        "expect": {
+            "name": "Chrome WebView",
+            "version": "43.0.2357.65",
+            "major": "43",
+            "type": "inapp"
         }
     },
     {
@@ -351,42 +489,6 @@
         }
     },
     {
-        "desc": "Chrome Headless",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome Safari/537.36",
-        "expect": {
-            "name": "Chrome Headless",
-            "version": "undefined",
-            "major": "undefined"
-        }
-    },
-    {
-        "desc": "Chrome Headless",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/60.0.3112.113 Safari/537.36",
-        "expect": {
-            "name": "Chrome Headless",
-            "version": "60.0.3112.113",
-            "major": "60"
-        }
-    },
-    {
-        "desc": "Chrome WebView",
-        "ua": "Mozilla/5.0 (Linux; Android 5.1.1; Nexus 5 Build/LMY48B; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/43.0.2357.65 Mobile Safari/537.36",
-        "expect": {
-            "name": "Chrome WebView",
-            "version": "43.0.2357.65",
-            "major": "43"
-        }
-    },
-    {
-        "desc": "Chrome on iOS",
-        "ua": "Mozilla/5.0 (iPhone; U; CPU iPhone OS 5_1_1 like Mac OS X; en) AppleWebKit/534.46.0 (KHTML, like Gecko) CriOS/19.0.1084.60 Mobile/9B206 Safari/7534.48.3",
-        "expect": {
-            "name": "Chrome",
-            "version": "19.0.1084.60",
-            "major": "19"
-        }
-    },
-    {
         "desc": "Chromium",
         "ua": "Mozilla/5.0 (X11; Linux i686) AppleWebKit/535.7 (KHTML, like Gecko) Ubuntu/11.10 Chromium/16.0.912.21 Chrome/16.0.912.21 Safari/535.7",
         "expect": {
@@ -396,12 +498,39 @@
         }
     },
     {
-        "desc": "Chrome on Android",
-        "ua": "Mozilla/5.0 (Linux; U; Android-4.0.3; en-us; Galaxy Nexus Build/IML74K) AppleWebKit/535.7 (KHTML, like Gecko) CrMo/16.0.912.75 Mobile Safari/535.7",
+        "desc": "Cobalt 23 Master",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/23.master.0.0-devel (unlike Gecko) v8/8.8.278.8-jit gles Starboard/15",
         "expect": {
-            "name": "Chrome",
-            "version": "16.0.912.75",
-            "major": "16"
+            "name": "Cobalt",
+            "version": "23.0.0",
+            "major": "23"
+        }
+    },
+    {
+        "desc": "Cobalt 23 LTS",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/23.lts.1.0-qa (unlike Gecko) v8/8.8.278.8-jit gles Starboard/15",
+        "expect": {
+            "name": "Cobalt",
+            "version": "23.1.0",
+            "major": "23"
+        }
+    },
+    {
+        "desc": "Cobalt 11",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/11.0-qa (unlike Gecko) Starboard/6",
+        "expect": {
+            "name": "Cobalt",
+            "version": "11.0",
+            "major": "11"
+        }
+    },
+    {
+        "desc": "Cobalt 9",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/9.0-qa (unlike Gecko) Starboard/4",
+        "expect": {
+            "name": "Cobalt",
+            "version": "9.0",
+            "major": "9"
         }
     },
     {
@@ -414,30 +543,32 @@
         }
     },
     {
-        "desc": "Comodo Dragon",
-        "ua": "Mozilla/5.0 (Windows NT 6.2) AppleWebKit/535.7 (KHTML, like Gecko) Comodo_Dragon/16.1.1.0 Chrome/16.0.912.63 Safari/535.7",
-        "expect": {
-            "name": "Dragon",
-            "version": "16.1.1.0",
-            "major": "16"
-        }
-    },
-    {
-        "desc": "Comodo Dragon",
-        "ua": "Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Dragon/98.0.4758.102 Chrome/98.0.4758.102 Safari/537.36",
-        "expect": {
-            "name": "Dragon",
-            "version": "98.0.4758.102",
-            "major": "98"
-        }
-    },
-    {
         "desc": "Conkeror",
         "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:6.0.1) Gecko/20110831 conkeror/0.9.3",
         "expect": {
             "name": "conkeror",
             "version": "0.9.3",
             "major": "0"
+        }
+    },
+    {
+        "desc": "Daum App Android",
+        "ua": "Mozilla/5.0 (Linux; Android 11; SM-G970N Build/RP1A.200720.012; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36 DaumApps/7.5.0 DaumDevice/mobile",
+        "expect": {
+            "name": "Daum",
+            "version": "7.5.0",
+            "major": "7",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Daum App iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Safari/605.1.15 Mobile/15E148 DaumApps/7.5.1 DaumDevice/mobile",
+        "expect": {
+            "name": "Daum",
+            "version": "7.5.1",
+            "major": "7",
+            "type": "inapp"
         }
     },
     {
@@ -459,12 +590,39 @@
         }
     },
     {
+        "desc": "Dooble",
+        "ua": "Mozilla/5.0 (X11; Haiku BePC) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.15.17 Chrome/87.0.4280.144 Safari/537.36 Dooble/2023.12.25 Dooble/2023.12.25",
+        "expect": {
+            "name": "Dooble",
+            "version": "2023.12.25",
+            "major": "2023"
+        }
+    },
+    {
         "desc": "Doris",
         "ua": "Doris/1.15 [en] (Symbian)",
         "expect": {
             "name": "Doris",
             "version": "1.15",
             "major": "1"
+        }
+    },
+    {
+        "desc": "Comodo Dragon",
+        "ua": "Mozilla/5.0 (Windows NT 6.2) AppleWebKit/535.7 (KHTML, like Gecko) Comodo_Dragon/16.1.1.0 Chrome/16.0.912.63 Safari/535.7",
+        "expect": {
+            "name": "Dragon",
+            "version": "16.1.1.0",
+            "major": "16"
+        }
+    },
+    {
+        "desc": "Comodo Dragon",
+        "ua": "Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Dragon/98.0.4758.102 Chrome/98.0.4758.102 Safari/537.36",
+        "expect": {
+            "name": "Dragon",
+            "version": "98.0.4758.102",
+            "major": "98"
         }
     },
     {
@@ -486,6 +644,116 @@
         }
     },
     {
+        "desc": "Ecosia on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 10; SM-G975U) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4183.127 Mobile Safari/537.36 (Ecosia android@85.0.4183.127)",
+        "expect": {
+            "name": "Ecosia",
+            "version": "85.0.4183.127",
+            "major": "85"
+        }
+    },
+    {
+        "desc": "Ecosia on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_3 like Mac OS X) AppleWebKit/603.3.8 (KHTML, like Gecko) Mobile/14G60 (Ecosia ios@3.0.1.533)",
+        "expect": {
+            "name": "Ecosia",
+            "version": "3.0.1.533",
+            "major": "3"
+        }
+    },
+    {
+        "desc": "Microsoft Edge WebView",
+        "ua": "Mozilla/5.0 (Windows IoT 10.0; Android 6.0.1; WebView/3.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.140 Mobile Safari/537.36 Edge/18.17763",
+        "expect": {
+            "name": "Edge WebView",
+            "version": "18.17763",
+            "major": "18",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Microsoft Edge WebView2",
+        "ua": "Mozilla/5.0 (Linux; Android 11; SM-G991B Build/RP1A.200720.012; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/91.0.4472.120 Mobile Safari/537.36 EdgW/1.0",
+        "expect": {
+            "name": "Edge WebView2",
+            "version": "91.0.4472.120",
+            "major": "91",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Microsoft Edge 0.1",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36 Edge/12.0",
+        "expect": {
+            "name": "Edge",
+            "version": "12.0",
+            "major": "12"
+        }
+    },
+    {
+        "desc": "Microsoft Edge 42",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.140 Safari/537.36 Edge/17.17134",
+        "expect": {
+            "name": "Edge",
+            "version": "17.17134",
+            "major": "17"
+        }
+    },
+    {
+        "desc": "Microsoft Edge 44",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.140 Safari/537.36 Edge/18.17763",
+        "expect": {
+            "name": "Edge",
+            "version": "18.17763",
+            "major": "18"
+        }
+    },
+    {
+        "desc": "Microsoft Edge 100",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.1108.55 Safari/537.36 Edg/100.0.1108.55",
+        "expect": {
+            "name": "Edge",
+            "version": "100.0.1108.55",
+            "major": "100"
+        }
+    },
+    {
+        "desc": "Microsoft Edge on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 11_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/11.0 EdgiOS/42.1.1.0 Mobile/15F79 Safari/605.1.15",
+        "expect": {
+            "name": "Edge",
+            "version": "42.1.1.0",
+            "major": "42"
+        }
+    },
+    {
+        "desc": "Microsoft Edge on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 8.0.0; G8441 Build/47.1.A.12.270) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.123 Mobile Safari/537.36 EdgA/42.0.0.2529",
+        "expect": {
+            "name": "Edge",
+            "version": "42.0.0.2529",
+            "major": "42"
+        }
+    },
+    {
+        "desc": "Microsoft Edge Chromium",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.48 Safari/537.36 Edg/74.1.96.24",
+        "expect": {
+            "name": "Edge",
+            "version": "74.1.96.24",
+            "major": "74"
+        }
+    },
+    {
+        "desc": "Electron",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Atom/1.41.0 Chrome/69.0.3497.128 Electron/4.2.7 Safari/537.36",
+        "expect": {
+            "name": "Electron",
+            "version": "4.2.7",
+            "major": "4"
+        }
+    },
+    {
         "desc": "Epiphany",
         "ua": "Mozilla/5.0 (X11; U; FreeBSD i386; en-US; rv:1.7) Gecko/20040628 Epiphany/1.2.6",
         "expect": {
@@ -495,57 +763,13 @@
         }
     },
     {
-        "desc": "Flow",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_0) EkiohFlow/5.7.4.30559 Flow/5.7.4 (like Gecko Firefox/53.0 rv:53.0)",
-        "expect": {
-            "name": "Flow",
-            "version": "5.7.4",
-            "major": "5"
-        }
-    },
-    {
-        "desc": "Go Browser",
-        "ua": "NokiaE66/GoBrowser/2.0.297",
-        "expect": {
-            "name": "GoBrowser",
-            "version": "2.0.297",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Waterfox",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:55.0) Gecko/20100101 Firefox/55.2.2 Waterfox/55.2.2",
-        "expect": {
-            "name": "Waterfox",
-            "version": "55.2.2",
-            "major": "55"
-        }
-    },
-    {
-        "desc": "PaleMoon",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:52.9) Gecko/20100101 Goanna/3.4 Firefox/52.9 PaleMoon/27.6.1",
-        "expect": {
-            "name": "PaleMoon",
-            "version": "27.6.1",
-            "major": "27"
-        }
-    },
-    {
-        "desc": "Basilisk",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:55.0) Gecko/20100101 Goanna/4.0 Firefox/55.0 Basilisk/20171113",
-        "expect": {
-            "name": "Basilisk",
-            "version": "20171113",
-            "major": "20171113"
-        }
-    },
-    {
         "desc": "Facebook in-App Browser for Android with version",
         "ua": "Mozilla/5.0 (Linux; Android 5.0; SM-G900P Build/LRX21T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/43.0.2357.121 Mobile Safari/537.36 [FB_IAB/FB4A;FBAV/35.0.0.48.273;]",
         "expect": {
             "name": "Facebook",
             "version": "35.0.0.48.273",
-            "major": "35"
+            "major": "35",
+            "type": "inapp"
         }
     },
     {
@@ -554,7 +778,8 @@
         "expect": {
             "name": "Facebook",
             "version": "91.0.0.41.73",
-            "major": "91"
+            "major": "91",
+            "type": "inapp"
         }
     },
     {
@@ -562,35 +787,9 @@
         "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [FBAN/FBIOS;FBDV/iPhone10,2;FBMD/iPhone;FBSN/iOS;FBSV/13.3.1;FBSS/3;FBID/phone;FBLC/en_US;FBOP/5;FBCR/]",
         "expect": {
             "name": "Facebook",
-            "version": "undefined",
-            "major": "undefined"
-        }
-    },
-    {
-        "desc": "Klarna in-App Browser for iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Klarna/23.36.223",
-        "expect": {
-            "name": "Klarna",
-            "version": "23.36.223",
-            "major": "23"
-        }
-    },
-    {
-        "desc": "Klarna in-App Browser for Android",
-        "ua": "Mozilla/5.0 (Linux; Android 12; moto g(60)s Build/S3RLS32.114-25-13; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36 Klarna/23.36.215",
-        "expect": {
-            "name": "Klarna",
-            "version": "23.36.215",
-            "major": "23"
-        }
-    },
-    {
-        "desc": "Instagram in-App Browser for iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 142.0.0.22.109 (iPhone12,5; iOS 14_1; en_US; en-US; scale=3.00; 1242x2688; 214888322) NW/1",
-        "expect": {
-            "name": "Instagram",
-            "version": "142.0.0.22.109",
-            "major": "142"
+            "version": null,
+            "major": null,
+            "type": "inapp"
         }
     },
     {
@@ -600,51 +799,6 @@
             "name": "Falkon",
             "version": "3.0.0",
             "major": "3"
-        }
-    },
-    {
-        "desc": "Firebird",
-        "ua": "Mozilla/5.0 (Windows; U; Win98; en-US; rv:1.5) Gecko/20031007 Firebird/0.7",
-        "expect": {
-            "name": "Firebird",
-            "version": "0.7",
-            "major": "0"
-        }
-    },
-    {
-        "desc": "Firefox",
-        "ua": "Mozilla/5.0 (Windows NT 6.1; rv:15.0) Gecko/20120716 Firefox/15.0a2",
-        "expect": {
-            "name": "Firefox",
-            "version": "15.0a2",
-            "major": "15"
-        }
-    },
-    {
-        "desc": "Firefox",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:100.0) Gecko/20100101 Firefox/100.0",
-        "expect": {
-            "name": "Firefox",
-            "version": "100.0",
-            "major": "100"
-        }
-    },
-    {
-        "desc": "Firefox Reality",
-        "ua": "Mozilla/5.0 (Android 7.1.2; Mobile VR; rv:65.0) Gecko/65.0 Firefox/65.0",
-        "expect": {
-            "name": "Firefox Reality",
-            "version": "65.0",
-            "major": "65"
-        }
-    },
-    {
-        "desc": "Firefox-based browser",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:80.0) Gecko/20100101 Firefox/80.0 AppName/1.0",
-        "expect": {
-            "name": "Firefox",
-            "version": "80.0",
-            "major": "80"
         }
     },
     {
@@ -666,12 +820,57 @@
         }
     },
     {
+        "desc": "Firebird",
+        "ua": "Mozilla/5.0 (Windows; U; Win98; en-US; rv:1.5) Gecko/20031007 Firebird/0.7",
+        "expect": {
+            "name": "Firebird",
+            "version": "0.7",
+            "major": "0"
+        }
+    },
+    {
         "desc": "Firefox Focus",
         "ua": "Mozilla/5.0 (Linux; Android 7.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Focus/6.1.1 Chrome/68.0.3440.91 Mobile Safari/537.36",
         "expect": {
             "name": "Firefox Focus",
             "version": "6.1.1",
             "major": "6"
+        }
+    },
+    {
+        "desc": "Firefox Reality",
+        "ua": "Mozilla/5.0 (Android 7.1.2; Mobile VR; rv:65.0) Gecko/65.0 Firefox/65.0",
+        "expect": {
+            "name": "Firefox Reality",
+            "version": "65.0",
+            "major": "65"
+        }
+    },
+    {
+        "desc": "Firefox",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; rv:15.0) Gecko/20120716 Firefox/15.0a2",
+        "expect": {
+            "name": "Firefox",
+            "version": "15.0a2",
+            "major": "15"
+        }
+    },
+    {
+        "desc": "Firefox",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:100.0) Gecko/20100101 Firefox/100.0",
+        "expect": {
+            "name": "Firefox",
+            "version": "100.0",
+            "major": "100"
+        }
+    },
+    {
+        "desc": "Firefox-based browser",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:80.0) Gecko/20100101 Firefox/80.0 AppName/1.0",
+        "expect": {
+            "name": "Firefox",
+            "version": "80.0",
+            "major": "80"
         }
     },
     {
@@ -684,12 +883,40 @@
         }
     },
     {
+        "desc": "Flow",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_0) EkiohFlow/5.7.4.30559 Flow/5.7.4 (like Gecko Firefox/53.0 rv:53.0)",
+        "expect": {
+            "name": "Flow",
+            "version": "5.7.4",
+            "major": "5"
+        }
+    },
+    {
+        "desc": "Go Browser",
+        "ua": "NokiaE66/GoBrowser/2.0.297",
+        "expect": {
+            "name": "GoBrowser",
+            "version": "2.0.297",
+            "major": "2"
+        }
+    },
+    {
         "desc": "GoBrowser",
         "ua": "Nokia5700XpressMusic/GoBrowser/1.6.91",
         "expect": {
             "name": "GoBrowser",
             "version": "1.6.91",
             "major": "1"
+        }
+    },
+    {
+        "desc": "GSA on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_2 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) GSA/30.1.161623614 Mobile/14F89 Safari/602.1",
+        "expect": {
+            "name": "GSA",
+            "version": "30.1.161623614",
+            "major": "30",
+            "type": "inapp"
         }
     },
     {
@@ -708,6 +935,24 @@
             "name": "HeyTap",
             "version": "40.8.10.1",
             "major": "40"
+        }
+    },
+    {
+        "desc": "Hi Browser",
+        "ua": "Mozilla/5.0 (Linux; Android 14; en; TECNO BG6m Build/SP1A.210812.016) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 HiBrowser/v2.25.6.3;lang=es;nation=DO;locale=es_DO UWS/ Mobile Safari/537.36",
+        "expect": {
+            "name": "HiBrowser",
+            "version": "2.25.6.3",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "HuaweiBrowser",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4183.121 Safari/537.36 HBPC/11.0.2.302",
+        "expect": {
+            "name": "Huawei Browser",
+            "version": "11.0.2.302",
+            "major": "11"
         }
     },
     {
@@ -747,11 +992,11 @@
         }
     },
     {
-        "desc": "IceApe",
-        "ua": "Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.9.1.19) Gecko/20110817 Iceape/2.0.14",
+        "desc": "iCab",
+        "ua": "iCab/2.9.5 (Macintosh; U; PPC; Mac OS X)",
         "expect": {
-            "name": "Iceape",
-            "version": "2.0.14",
+            "name": "iCab",
+            "version": "2.9.5",
             "major": "2"
         }
     },
@@ -762,6 +1007,15 @@
             "name": "ICEbrowser",
             "version": "6.1.2",
             "major": "6"
+        }
+    },
+    {
+        "desc": "IceApe",
+        "ua": "Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.9.1.19) Gecko/20110817 Iceape/2.0.14",
+        "expect": {
+            "name": "Iceape",
+            "version": "2.0.14",
+            "major": "2"
         }
     },
     {
@@ -783,24 +1037,6 @@
         }
     },
     {
-        "desc": "iCab",
-        "ua": "iCab/2.9.5 (Macintosh; U; PPC; Mac OS X)",
-        "expect": {
-            "name": "iCab",
-            "version": "2.9.5",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "IEMobile",
-        "ua": "Mozilla/4.0 (compatible; MSIE 6.0; Windows CE; IEMobile 7.11) 320x240; VZW; Motorola-Q9c; Windows Mobile 6.1 Standard",
-        "expect": {
-            "name": "IEMobile",
-            "version": "7.11",
-            "major": "7"
-        }
-    },
-    {
         "desc": "IE 11 with IE token",
         "ua": "Mozilla/5.0 (IE 11.0; Windows NT 6.3; WOW64; Trident/7.0; rv:11.0) like Gecko",
         "expect": {
@@ -816,6 +1052,52 @@
             "name": "IE",
             "version": "11.0",
             "major": "11"
+        }
+    },
+    {
+        "desc": "MSIE",
+        "ua": "Mozilla/4.0 (compatible; MSIE 5.0b1; Mac_PowerPC)",
+        "expect": {
+            "name": "IE",
+            "version": "5.0b1",
+            "major": "5"
+        }
+    },
+    {
+        "desc": "IE11 on Windows 7 (ua length >255)",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64; APCPMS=^N201205020840572565478A37A6F9C41BD33F_9975^; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; InfoPath.3; .NET4.0C; .NET4.0E; MARKANYEPS#25118; Zoom 3.6.0; rv:11.0) like Gecko",
+        "expect": {
+            "name": "IE",
+            "version": "11.0",
+            "major": "11"
+        }
+    },
+    {
+        "desc": "IEMobile",
+        "ua": "Mozilla/4.0 (compatible; MSIE 6.0; Windows CE; IEMobile 7.11) 320x240; VZW; Motorola-Q9c; Windows Mobile 6.1 Standard",
+        "expect": {
+            "name": "IEMobile",
+            "version": "7.11",
+            "major": "7"
+        }
+    },
+    {
+        "desc": "Instagram in-App Browser for iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 142.0.0.22.109 (iPhone12,5; iOS 14_1; en_US; en-US; scale=3.00; 1242x2688; 214888322) NW/1",
+        "expect": {
+            "name": "Instagram",
+            "version": "142.0.0.22.109",
+            "major": "142",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Iridium",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Iridium/43.8 Safari/537.36 Chrome/43.0.2357.132",
+        "expect": {
+            "name": "Iridium",
+            "version": "43.8",
+            "major": "43"
         }
     },
     {
@@ -864,6 +1146,36 @@
         }
     },
     {
+        "desc": "KakaoStory App Android",
+        "ua": "Mozilla/5.0 (Linux; Android 12; SM-G988N Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.79 Mobile Safari/537.36 KAKAOSTORY/6.8.3_21046",
+        "expect": {
+            "name": "KAKAOSTORY",
+            "version": "6.8.3_21046",
+            "major": "6",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "KakaoTalk App Android",
+        "ua": "Mozilla/5.0 (Linux; Android 12; SM-G988N Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.79 Mobile Safari/537.36;KAKAOTALK 2409760",
+        "expect": {
+            "name": "KAKAOTALK",
+            "version": "2409760",
+            "major": "2409760",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "KakaoTalk App iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU; iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 BizWebView KAKAOTALK 9.7.6",
+        "expect": {
+            "name": "KAKAOTALK",
+            "version": "9.7.6",
+            "major": "9",
+            "type": "inapp"
+        }
+    },
+    {
         "desc": "Kindle Browser",
         "ua": "Mozilla/4.0 (compatible; Linux 2.6.22) NetFront/3.4 Kindle/2.5 (screen 600x800; rotate)",
         "expect": {
@@ -879,6 +1191,26 @@
             "name": "Klar",
             "version": "1.0",
             "major": "1"
+        }
+    },
+    {
+        "desc": "Klarna in-App Browser for iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Klarna/23.36.223",
+        "expect": {
+            "name": "Klarna",
+            "version": "23.36.223",
+            "major": "23",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Klarna in-App Browser for Android",
+        "ua": "Mozilla/5.0 (Linux; Android 12; moto g(60)s Build/S3RLS32.114-25-13; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36 Klarna/23.36.215",
+        "expect": {
+            "name": "Klarna",
+            "version": "23.36.215",
+            "major": "23",
+            "type": "inapp"
         }
     },
     {
@@ -900,66 +1232,28 @@
         }
     },
     {
-        "desc": "PicoBrowser",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64; Pico Neo3 Link OS5.8.4.0 like Quest) AppleWebKit/537.36 (KHTML, like Gecko) PicoBrowser/3.3.22 Chrome/105.0.5195.68 VR Safari/537.36",
-        "expect": {
-            "name": "Pico Browser",
-            "version": "3.3.22",
-            "major": "3"
-        }
-    },
-    {
-        "desc": "PicoBrowser",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64; PICO 4 OS5.4.0 like Quest) AppleWebKit/537.36 (KHTML, like Gecko) PicoBrowser/3.3.22 Chrome/105.0.5195.68 VR Safari/537.36 OculusBrowser/7.0",
-        "expect": {
-            "name": "Pico Browser",
-            "version": "3.3.22",
-            "major": "3"
-        }
-    },
-    {
-        "desc": "Rekonq",
-        "ua": "Mozilla/5.0 (X11; U; Linux x86_64; cs-CZ) AppleWebKit/533.3 (KHTML, like Gecko) rekonq Safari/533.3",
-        "expect": {
-            "name": "rekonq",
-            "version": "undefined",
-            "major": "undefined"
-        }
-    },
-    {
-        "desc": "Smart Lenovo Browser",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36 SLBrowser/8.0.0.10171 SLBChan/8",
-        "expect": {
-            "name": "Smart Lenovo Browser",
-            "version": "8.0.0.10171",
-            "major": "8"
-        }
-    },
-    {
-        "desc": "Smart Lenovo Browser",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 SLBrowser/9.0.0.9011 SLBChan/10",
-        "expect": {
-            "name": "Smart Lenovo Browser",
-            "version": "9.0.0.9011",
-            "major": "9"
-        }
-    },
-    {
-        "desc": "LibreWolf",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:91.0) Gecko/20100101 LibreWolf/91.0",
-        "expect": {
-            "name": "LibreWolf",
-            "version": "91.0",
-            "major": "91"
-        }
-    },
-    {
         "desc": "Ladybird",
         "ua": "Mozilla/5.0 (Linux; x86_64) Ladybird/1.0",
         "expect": {
             "name": "Ladybird",
             "version": "1.0",
             "major": "1"
+        }
+    },
+    {
+        "desc": "LieBao Browser",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.154 Safari/537.36 LBBROWSER",
+        "expect": {
+            "name": "LBBROWSER"
+        }
+    },
+    {
+        "desc": "LG Browser",
+        "ua": "Mozilla/5.0 (Unknown; Linux armv7l) AppleWebKit/537.1+ (KHTML, like Gecko) Safari/537.1+ LG Browser/6.00.00(+mouse+3D+SCREEN+TUNER; LGE; 47LA621V-ZD; 04.28.17; 0x00000001;); LG NetCast.TV-2013 /04.28.17 (LG, 47LA621V-ZD, wired)",
+        "expect": {
+            "name": "LG Browser",
+            "version": "6.00.00",
+            "major": "6"
         }
     },
     {
@@ -972,12 +1266,40 @@
         }
     },
     {
+        "desc": "Lighthouse",
+        "ua": "Mozilla/5.0 (Linux; Android 7.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4590.2 Mobile Safari/537.36 Chrome-Lighthouse",
+        "expect": {
+            "name": "Lighthouse",
+            "version": null,
+            "major": null
+        }
+    },
+    {
+        "desc": "Lightpanda",
+        "ua": "Lightpanda/1.0",
+        "expect": {
+            "name": "Lightpanda",
+            "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Lightpanda with custom suffix",
+        "ua": "Lightpanda/1.0 MyBot/2.1",
+        "expect": {
+            "name": "Lightpanda",
+            "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
         "desc": "LINE on Android",
         "ua": "Mozilla/5.0 (Linux; Android 5.0; ASUS_Z00AD Build/LRX21V; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/51.0.2704.81 Mobile Safari/537.36 Line/6.5.1/IAB",
         "expect": {
             "name": "Line",
             "version": "6.5.1",
-            "major": "6"
+            "major": "6",
+            "type": "inapp"
         }
     },
     {
@@ -986,7 +1308,61 @@
         "expect": {
             "name": "Line",
             "version": "8.4.1",
-            "major": "8"
+            "major": "8",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "LinkedIn",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [LinkedInApp]",
+        "expect": {
+            "name": "LinkedIn",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Links in Linux",
+        "ua": "Links (2.xpre7; Linux 2.4.18 i586; x)",
+        "expect": {
+            "name": "Links",
+            "version": "2.xpre7",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Links in Mac",
+        "ua": "Links (2.1pre33; Darwin 8.11.0 Power Macintosh; 169x55)",
+        "expect": {
+            "name": "Links",
+            "version": "2.1pre33",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Links in NetBSD",
+        "ua": "Links (2.29; NetBSD 10.0 i386; GNU C 10.5; x)",
+        "expect": {
+            "name": "Links",
+            "version": "2.29",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Links in FreeBSD",
+        "ua": "Links (2.1pre15; FreeBSD 5.3-RELEASE i386; 196x84)",
+        "expect": {
+            "name": "Links",
+            "version": "2.1pre15",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Luakit",
+        "ua": "Mozilla/5.0 (Linux x86_64) AppleWebKit/535.4+ (KHTML, like Gecko) WebKitGTK+/1.6.3 luakit",
+        "expect": {
+            "name": "luakit",
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1057,8 +1433,8 @@
         "ua": "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.2; MyIE2; .NET CLR 1.1.4322)",
         "expect": {
             "name": "Maxthon",
-            "version": "undefined",
-            "major": "undefined"
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1066,8 +1442,8 @@
         "ua": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 5.1; SV1; Maxthon; .NET CLR 1.1.4322)",
         "expect": {
             "name": "Maxthon",
-            "version": "undefined",
-            "major": "undefined"
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1107,12 +1483,102 @@
         }
     },
     {
+        "desc": "Chrome on iOS",
+        "ua": "Mozilla/5.0 (iPhone; U; CPU iPhone OS 5_1_1 like Mac OS X; en) AppleWebKit/534.46.0 (KHTML, like Gecko) CriOS/19.0.1084.60 Mobile/9B206 Safari/7534.48.3",
+        "expect": {
+            "name": "Mobile Chrome",
+            "version": "19.0.1084.60",
+            "major": "19"
+        }
+    },
+    {
+        "desc": "Chrome on Android",
+        "ua": "Mozilla/5.0 (Linux; U; Android-4.0.3; en-us; Galaxy Nexus Build/IML74K) AppleWebKit/535.7 (KHTML, like Gecko) CrMo/16.0.912.75 Mobile Safari/535.7",
+        "expect": {
+            "name": "Mobile Chrome",
+            "version": "16.0.912.75",
+            "major": "16"
+        }
+    },
+    {
+        "desc": "Chrome Mobile",
+        "ua": "Mozilla/5.0 (Linux; Android 7.1.2; Nexus 5X Build/N2G47W) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36",
+        "expect": {
+            "name": "Mobile Chrome",
+            "version": "58.0.3029.83",
+            "major": "58"
+        }
+    },
+    {
+        "desc": "Firefox iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 9_1 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) FxiOS/1.1 Mobile/13B143 Safari/601.1.46",
+        "expect": {
+            "name": "Mobile Firefox",
+            "version": "1.1",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Firefox on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/112.0 Mobile/15E148 Safari/605.1.15",
+        "expect": {
+            "name": "Mobile Firefox",
+            "version": "112.0",
+            "major": "112"
+        }
+    },
+    {
+        "desc": "Firefox iOS using iPad",
+        "ua": "Mozilla/5.0 (iPad; CPU iPhone OS 8_3 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) FxiOS/1.0 Mobile/12F69 Safari/600.1.4",
+        "expect": {
+            "name": "Mobile Firefox",
+            "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Firefox Mobile",
+        "ua": "Mozilla/5.0 (Linux; Android 7.1.2; Nexus 5X Build/N2G47W) AppleWebKit/537.36 (KHTML, like Gecko) FxiOS/7.5b3349 Mobile/14F89 Safari/603.2.4",
+        "expect": {
+            "name": "Mobile Firefox",
+            "version": "7.5b3349",
+            "major": "7"
+        }
+    },
+    {
+        "desc": "Firefox Mobile",
+        "ua": "Mozilla/5.0 (Android 5.0; Mobile; rv:41.0) Gecko/41.0 Firefox/41.0",
+        "expect": {
+            "name": "Mobile Firefox",
+            "version": "41.0",
+            "major": "41"
+        }
+    },
+    {
         "desc": "Mobile Safari",
         "ua": "Mozilla/5.0 (iPhone; U; CPU iPhone OS 4_0 like Mac OS X; en-us) AppleWebKit/532.9 (KHTML, like Gecko) Version/4.0.5 Mobile/8A293 Safari/6531.22.7",
         "expect": {
             "name": "Mobile Safari",
             "version": "4.0.5",
             "major": "4"
+        }
+    },
+    {
+        "desc": "Mobile Safari",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)  Mobile/15E148 Safari/604.1",
+        "expect": {
+            "name": "Mobile Safari",
+            "version": null,
+            "major": null
+        }
+    },
+    {
+        "desc": "Mobile Safari including comma in minor version number",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6,2 Mobile/15E148 Safari/604.1",
+        "expect": {
+            "name": "Mobile Safari",
+            "version": "15.6,2",
+            "major": "15"
         }
     },
     {
@@ -1134,12 +1600,32 @@
         }
     },
     {
-        "desc": "MSIE",
-        "ua": "Mozilla/4.0 (compatible; MSIE 5.0b1; Mac_PowerPC)",
+        "desc": "Mozilla",
+        "ua": "Mozilla/2.02 [fr] (WinNT; I)",
         "expect": {
-            "name": "IE",
-            "version": "5.0b1",
-            "major": "5"
+            "name": "Mozilla",
+            "version": "2.02",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Naver App Android",
+        "ua": "Mozilla/5.0 (Linux; Android 12; SM-G988N Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.232 Whale/1.0.0.0 Crosswalk/26.90.3.21 Mobile Safari/537.36 NAVER(inapp; search; 1010; 11.11.2)",
+        "expect": {
+            "name": "NAVER",
+            "version": "11.11.2",
+            "major": "11",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Naver App iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 Mobile/15E148 Safari/605.1 NAVER(inapp; search; 720; 10.25.0; 11PRO)",
+        "expect": {
+            "name": "NAVER",
+            "version": "10.25.0",
+            "major": "10",
+            "type": "inapp"
         }
     },
     {
@@ -1206,6 +1692,15 @@
         }
     },
     {
+        "desc": "Norton",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Norton/130.0.0.0",
+        "expect": {
+            "name": "Norton Private Browser",
+            "version": "130.0.0.0",
+            "major": "130"
+        }
+    },
+    {
         "desc": "Obigo",
         "ua": "LG-GS290/V100 Obigo/WAP2.0 Profile/MIDP-2.1 Configuration/CLDC-1.1",
         "expect": {
@@ -1251,6 +1746,87 @@
         }
     },
     {
+        "desc": "Opera Coast",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 9_3_2 like Mac OS X; en) AppleWebKit/601.1.46 (KHTML, like Gecko) Coast/5.04.110603 Mobile/13F69 Safari/7534.48.3",
+        "expect": {
+            "name": "Opera Coast",
+            "version": "5.04.110603",
+            "major": "5"
+        }
+    },
+    {
+        "desc": "Opera GX on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 10; Redmi Note 8 Pro Build/QP1A.190711.020) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.5790.168 Mobile Safari/537.36 OPX/2",
+        "expect": {
+            "name": "Opera GX",
+            "version": "2",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Opera GX on Windows",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36 OPR/60.0.3255.50747 OPRGX/60.0.3255.50747",
+        "expect": {
+            "name": "Opera GX",
+            "version": "60.0.3255.50747",
+            "major": "60"
+        }
+    },
+    {
+        "desc": "Opera Mini",
+        "ua": "Opera/9.80 (J2ME/MIDP; Opera Mini/5.1.21214/19.916; U; en) Presto/2.5.25",
+        "expect": {
+            "name": "Opera Mini",
+            "version": "5.1.21214",
+            "major": "5"
+        }
+    },
+    {
+        "desc": "Opera Mini 8 above on iPhone",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 9_2 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) OPiOS/12.1.1.98980 Mobile/13C75 Safari/9537.53",
+        "expect": {
+            "name": "Opera Mini",
+            "version": "12.1.1.98980",
+            "major": "12"
+        }
+    },
+    {
+        "desc": "Opera Mobile",
+        "ua": "Opera/9.80 (Android 2.3.5; Linux; Opera Mobi/ADR-1111101157; U; de) Presto/2.9.201 Version/11.50",
+        "expect": {
+            "name": "Opera Mobi",
+            "version": "11.50",
+            "major": "11"
+        }
+    },
+    {
+        "desc": "Opera Neon",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.21 Safari/537.36 MMS/1.0.2531.0",
+        "expect": {
+            "name": "Opera Neon",
+            "version": "1.0.2531.0",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Opera Tablet",
+        "ua": "Opera/9.80 (Windows NT 6.1; Opera Tablet/15165; U; en) Presto/2.8.149 Version/11.1",
+        "expect": {
+            "name": "Opera Tablet",
+            "version": "11.1",
+            "major": "11"
+        }
+    },
+    {
+        "desc": "Opera Touch",
+        "ua": "Mozilla/5.0 (Linux; Android 7.0; Lenovo P2a42 Build/NRD90N) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/68.0.3440.91 Mobile Safari/537.36 OPT/1.10.33",
+        "expect": {
+            "name": "Opera Touch",
+            "version": "1.10.33",
+            "major": "1"
+        }
+    },
+    {
         "desc": "Opera > 9.80",
         "ua": "Opera/9.80 (X11; Linux x86_64; U; Linux Mint; en) Presto/2.2.15 Version/10.10",
         "expect": {
@@ -1278,15 +1854,6 @@
         }
     },
     {
-        "desc": "Opera Mobile",
-        "ua": "Opera/9.80 (Android 2.3.5; Linux; Opera Mobi/ADR-1111101157; U; de) Presto/2.9.201 Version/11.50",
-        "expect": {
-            "name": "Opera Mobi",
-            "version": "11.50",
-            "major": "11"
-        }
-    },
-    {
         "desc": "Opera Webkit",
         "ua": "Mozilla/5.0 AppleWebKit/537.22 (KHTML, like Gecko) Chrome/25.0.1364.123 Mobile Safari/537.22 OPR/14.0.1025.52315",
         "expect": {
@@ -1296,65 +1863,11 @@
         }
     },
     {
-        "desc": "Opera Mini",
-        "ua": "Opera/9.80 (J2ME/MIDP; Opera Mini/5.1.21214/19.916; U; en) Presto/2.5.25",
+        "desc": "Otter",
+        "ua": "Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/602.1 (KHTML, like Gecko) Otter/1.0.81",
         "expect": {
-            "name": "Opera Mini",
-            "version": "5.1.21214",
-            "major": "5"
-        }
-    },
-    {
-        "desc": "Opera Mini 8 above on iPhone",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 9_2 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) OPiOS/12.1.1.98980 Mobile/13C75 Safari/9537.53",
-        "expect": {
-            "name": "Opera Mini",
-            "version": "12.1.1.98980",
-            "major": "12"
-        }
-    },
-    {
-        "desc": "Opera GX on Android",
-        "ua": "Mozilla/5.0 (Linux; Android 10; Redmi Note 8 Pro Build/QP1A.190711.020) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.5790.168 Mobile Safari/537.36 OPX/2",
-        "expect": {
-            "name": "Opera GX",
-            "version": "2",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Opera GX on Windows",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36 OPR/60.0.3255.50747 OPRGX/60.0.3255.50747",
-        "expect": {
-            "name": "Opera GX",
-            "version": "60.0.3255.50747",
-            "major": "60"
-        }
-    },
-    {
-        "desc": "Opera Tablet",
-        "ua": "Opera/9.80 (Windows NT 6.1; Opera Tablet/15165; U; en) Presto/2.8.149 Version/11.1",
-        "expect": {
-            "name": "Opera Tablet",
-            "version": "11.1",
-            "major": "11"
-        }
-    },
-    {
-        "desc": "Opera Coast",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 9_3_2 like Mac OS X; en) AppleWebKit/601.1.46 (KHTML, like Gecko) Coast/5.04.110603 Mobile/13F69 Safari/7534.48.3",
-        "expect": {
-            "name": "Opera Coast",
-            "version": "5.04.110603",
-            "major": "5"
-        }
-    },
-    {
-        "desc": "Opera Touch",
-        "ua": "Mozilla/5.0 (Linux; Android 7.0; Lenovo P2a42 Build/NRD90N) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/68.0.3440.91 Mobile Safari/537.36 OPT/1.10.33",
-        "expect": {
-            "name": "Opera Touch",
-            "version": "1.10.33",
+            "name": "Otter",
+            "version": "1.0.81",
             "major": "1"
         }
     },
@@ -1365,6 +1878,24 @@
             "name": "OviBrowser",
             "version": "1.0.0.11.8",
             "major": "1"
+        }
+    },
+    {
+        "desc": "PaleMoon",
+        "ua": "(Windows NT 6.2; WOW64) KHTML/4.11 Gecko/20130308 Firefox/23.0 (PaleMoon/20.3)",
+        "expect": {
+            "name": "PaleMoon",
+            "version": "20.3",
+            "major": "20"
+        }
+    },
+    {
+        "desc": "PaleMoon",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:52.9) Gecko/20100101 Goanna/3.4 Firefox/52.9 PaleMoon/27.6.1",
+        "expect": {
+            "name": "PaleMoon",
+            "version": "27.6.1",
+            "major": "27"
         }
     },
     {
@@ -1386,12 +1917,57 @@
         }
     },
     {
+        "desc": "PicoBrowser",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; Pico Neo3 Link OS5.8.4.0 like Quest) AppleWebKit/537.36 (KHTML, like Gecko) PicoBrowser/3.3.22 Chrome/105.0.5195.68 VR Safari/537.36",
+        "expect": {
+            "name": "Pico Browser",
+            "version": "3.3.22",
+            "major": "3"
+        }
+    },
+    {
+        "desc": "PicoBrowser",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; PICO 4 OS5.8.2 like Quest) AppleWebKit/537.36 (KHTML, like Gecko) PicoBrowser/3.3.38 Chrome/105.0.5195.68 VR Safari/537.36",
+        "expect": {
+            "name": "Pico Browser",
+            "version": "3.3.38",
+            "major": "3"
+        }
+    },
+    {
+        "desc": "PicoBrowser",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; PICO 4 OS5.4.0 like Quest) AppleWebKit/537.36 (KHTML, like Gecko) PicoBrowser/3.3.22 Chrome/105.0.5195.68 VR Safari/537.36 OculusBrowser/7.0",
+        "expect": {
+            "name": "Pico Browser",
+            "version": "3.3.22",
+            "major": "3"
+        }
+    },
+    {
         "desc": "Polaris",
         "ua": "LG-LX600 Polaris/6.0 MMP/2.0 Profile/MIDP-2.1 Configuration/CLDC-1.1",
         "expect": {
             "name": "Polaris",
             "version": "6.0",
             "major": "6"
+        }
+    },
+    {
+        "desc": "Puffin",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; Lenovo P2a42 Build/MMB29M; en-us) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Mobile Safari/537.36 Puffin/6.0.8.15804AP",
+        "expect": {
+            "name": "Puffin",
+            "version": "6.0.8.15804AP",
+            "major": "6"
+        }
+    },
+    {
+        "desc": "Puffin",
+        "ua": "Mozilla/5.0 (Linux; Android 7.1.1; ZTE BLADE A0620 Build/NMF26F; ru-ru) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.136 Mobile Safari/537.36 Puffin/9.2.0.50586AP",
+        "expect": {
+            "name": "Puffin",
+            "version": "9.2.0.50586AP",
+            "major": "9"
         }
     },
     {
@@ -1410,6 +1986,42 @@
             "name": "QQBrowser",
             "version": "9.9",
             "major": "9"
+        }
+    },
+    {
+        "desc": "QQ on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0_2 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A456 QQ/6.5.3.410 V1_IPH_SQ_6.5.3_1_APP_A Pixel/1080 Core/UIWebView NetType/WIFI Mem/26",
+        "expect": {
+            "name": "QQBrowser",
+            "version": "6.5.3.410",
+            "major": "6"
+        }
+    },
+    {
+        "desc": "QQ on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0; PRO 6 Build/MRA58K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/37.0.0.0 Mobile MQQBrowser/6.8 TBS/036824 Safari/537.36 V1_AND_SQ_6.5.8_422_YYB_D PA QQ/6.5.8.2910 NetType/WIFI WebP/0.3.0 Pixel/1080",
+        "expect": {
+            "name": "QQBrowser",
+            "version": "6.5.8.2910",
+            "major": "6"
+        }
+    },
+    {
+        "desc": "Supposed not to be detected as WeChat",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.124 Safari/537.36 qblink wegame.exe WeGame/5.1.1.11100 QBCore/3.70.107.400 QQBrowser/9.0.2524.400",
+        "expect": {
+            "name": "QQBrowser",
+            "version": "9.0.2524.400",
+            "major": "9"
+        }
+    },
+    {
+        "desc": "QQBrowserLite",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_1) AppleWebKit/602.2.14 (KHTML, like Gecko) Version/10.0.1 Safari/602.2.14 QQBrowserLite/1.1.0",
+        "expect": {
+            "name": "QQBrowserLite",
+            "version": "1.1.0",
+            "major": "1"
         }
     },
     {
@@ -1437,6 +2049,51 @@
             "name": "QupZilla",
             "version": "1.8.9",
             "major": "1"
+        }
+    },
+    {
+        "desc": "qutebrowser",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) qutebrowser/2.4.0 QtWebEngine/5.15.6 Chrome/95.0.4628.2 Safari/537.36",
+        "expect": {
+            "name": "qutebrowser",
+            "version": "2.4.0",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Qwant",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_1_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) QwantMobile/6.7.6 Mobile/15E148 Safari/605.1.15",
+        "expect": {
+            "name": "Qwant",
+            "version": "6.7.6",
+            "major": "6"
+        }
+    },
+    {
+        "desc": "Qwant",
+        "ua": "QwantMobile/2.0 (Android 8.0.0; Mobile; rv:59.0) Gecko/59.0 Firefox/59.0 QwantBrowser/59.0",
+        "expect": {
+            "name": "Qwant",
+            "version": "59.0",
+            "major": "59"
+        }
+    },
+    {
+        "desc": "Qwant",
+        "ua": "QwantMobile/2.0 (iPad; CPU OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) QwantiOS/2.7.0b1 Mobile/15E148 Safari/605.1.15",
+        "expect": {
+            "name": "Qwant",
+            "version": "2.0",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "Rekonq",
+        "ua": "Mozilla/5.0 (X11; U; Linux x86_64; cs-CZ) AppleWebKit/533.3 (KHTML, like Gecko) rekonq Safari/533.3",
+        "expect": {
+            "name": "rekonq",
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1471,8 +2128,35 @@
         "ua": "Mozilla/5.0 (Macintosh; U; PPC Mac OS X; sv-se) AppleWebKit/419 (KHTML, like Gecko) Safari/419.3",
         "expect": {
             "name": "Safari",
-            "version": "2.0.4",
-            "major": "2"
+            "version": "1",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Safari including comma in minor version number",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6,2 Safari/605.1.15",
+        "expect": {
+            "name": "Safari",
+            "version": "15.6,2",
+            "major": "15"
+        }
+    },
+    {
+        "desc": "Sailfish Browser",
+        "ua": "Mozilla/5.0 (Linux; U; Sailfish 3.0; Mobile; rv:45.0) Gecko/45.0 Firefox/45.0 SailfishBrowser/1.0",
+        "expect": {
+            "name": "Sailfish Browser",
+            "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Android Browser on Samsung S6 (SM-G925F)",
+        "ua": "Mozilla/5.0 (Linux; Android 5.0.2; SAMSUNG SM-G925F Build/LRX22G) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/3.0 Chrome/38.0.2125.102 Mobile Safari/537.36",
+        "expect": {
+            "name": "Samsung Internet",
+            "version": "3.0",
+            "major": "3"
         }
     },
     {
@@ -1509,6 +2193,15 @@
             "name": "Samsung Internet",
             "version": "4.0",
             "major": "4"
+        }
+    },
+    {
+        "desc": "Samsung Internet in Redmi 8A",
+        "ua": "Mozilla/5.0 (Linux; Android 10; Redmi 8A) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/23.0 Chrome/115.0.0.0 Mobile Safari/537.36",
+        "expect": {
+            "name": "Samsung Internet",
+            "version": "23.0",
+            "major": "23"
         }
     },
     {
@@ -1588,8 +2281,8 @@
         "ua": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 5.1; Trident/4.0; SlimBrowser)",
         "expect": {
             "name": "SlimBrowser",
-            "version": "undefined",
-            "major": "undefined"
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1602,12 +2295,94 @@
         }
     },
     {
+        "desc": "Smart Lenovo Browser",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36 SLBrowser/8.0.0.10171 SLBChan/8",
+        "expect": {
+            "name": "Smart Lenovo Browser",
+            "version": "8.0.0.10171",
+            "major": "8"
+        }
+    },
+    {
+        "desc": "Smart Lenovo Browser",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 SLBrowser/9.0.0.9011 SLBChan/10",
+        "expect": {
+            "name": "Smart Lenovo Browser",
+            "version": "9.0.0.9011",
+            "major": "9"
+        }
+    },
+    {
+        "desc": "Snapchat",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/15E148 Snapchat/12.33.0.36 (like Safari/8614.1.25.0.31, panda)",
+        "expect": {
+            "name": "Snapchat",
+            "version": "12.33.0.36",
+            "major": "12",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Sogou Browser",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.221 Safari/537.36 SE 2.X MetaSr 1.0",
+        "expect": {
+            "name": "Sogou Explorer",
+            "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Sogou Mobile Browser",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_2 like Mac OS X) AppleWebKit/603.2.4 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30 SogouMSE,SogouMobileBrowser/3.7.4",
+        "expect": {
+            "name": "Sogou Mobile",
+            "version": "3.7.4",
+            "major": "3"
+        }
+    },
+    {
+        "desc": "Steam Client",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; Valve Steam Client/default/1705108172) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4183.121 Safari/537.36",
+        "expect": {
+            "name": "Steam",
+            "version": null,
+            "major": null
+        }
+    },
+    {
+        "desc": "Steam Big Picture",
+        "ua": "Mozilla/5.0 (Linux; U; X11; en-US; Valve Steam Tenfoot/1660688177; ) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.105 Safari/537.36",
+        "expect": {
+            "name": "Steam",
+            "version": null,
+            "major": null
+        }
+    },
+    {
+        "desc": "Steam Overlay",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; Valve Steam GameOverlay/default/1741737356) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.183 Safari/537.36",
+        "expect": {
+            "name": "Steam",
+            "version": null,
+            "major": null
+        }
+    },
+    {
+        "desc": "Surf Browser",
+        "ua": "Mozilla/5.0 (Android 6.0; HUAWEI ALE-L21) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/30.0.0.0 Mobile Safari/537.36 SurfBrowser/3.0",
+        "expect": {
+            "name": "Surf",
+            "version": "3.0",
+            "major": "3"
+        }
+    },
+    {
         "desc": "Swiftfox",
         "ua": "Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.8.1) Gecko/20061024 Firefox/2.0 (Swiftfox)",
         "expect": {
             "name": "Swiftfox",
-            "version": "undefined",
-            "major": "undefined"
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1615,8 +2390,8 @@
         "ua": "Mozilla/5.0 (X11; GNU/Linux) AppleWebKit/601.1 (KHTML, like Gecko) Tesla QtCarBrowser Safari/601.1",
         "expect": {
             "name": "Tesla",
-            "version": "undefined",
-            "major": "undefined"
+            "version": null,
+            "major": null
         }
     },
     {
@@ -1629,11 +2404,89 @@
         }
     },
     {
+        "desc": "TikTok",
+        "ua": "Mozilla/5.0 (Linux; Android 11; 21061119AG Build/RP1A.200720.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/92.0.4515.131 Mobile Safari/537.36 trill_2022109040 JsSdk/1.0 NetType/MOBILE Channel/googleplay AppName/musical_ly app_version/21.9.4 ByteLocale/ru-RU ByteFullLocale/ru-RU Region/KG BytedanceWebview/d8a21c6",
+        "expect": {
+            "name": "TikTok",
+            "version": "21.9.4",
+            "major": "21",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "TikTok",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 musical_ly_21.1.0 JsSdk/2.0 NetType/4G Channel/App Store ByteLocale/ru Region/RU ByteFullLocale/ru-RU isDarkMode/1 WKWebView/1 BytedanceWebview/d8a21c6",
+        "expect": {
+            "name": "TikTok",
+            "version": "21.1.0",
+            "major": "21",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "TikTok",
+        "ua": "Mozilla/5.0 (Linux; Android 10; STK-LX1 Build/HONORSTK-LX1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/110.0.5481.153 Mobile Safari/537.36 musical_ly_2022803040 JsSdk/1.0 NetType/WIFI Channel/huaweiadsglobal_int AppName/musical_ly app_version/28.3.4 ByteLocale/en ByteFullLocale/en Region/IQ Spark/1.2.7-alpha.8 AppVersion/28.3.4 PIA/1.5.11 BytedanceWebview/d8a21c6",
+        "expect": {
+            "name": "TikTok",
+            "version": "28.3.4",
+            "major": "28",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "TikTok",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari/604.1 trill_43.0.0 BytedanceWebview/d8a21c6",
+        "expect": {
+            "name": "TikTok",
+            "version": "43.0.0",
+            "major": "43",
+            "type": "inapp"
+        }
+    },
+    {
         "desc": "Tizen Browser",
         "ua": "Mozilla/5.0 (Linux; U; Tizen/1.0 like Android; en-us; AppleWebKit/534.46 (KHTML, like Gecko) Tizen Browser/1.0 Mobile",
         "expect": {
             "name": "Tizen Browser",
             "version": "1.0",
+            "major": "1"
+        }
+    },
+    {
+        "desc": "Twitter",
+        "ua": "Mozilla/5.0 (Linux; Android 13; CPH2531 Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/123.0.6312.120 Mobile Safari/537.36 TwitterAndroid",
+        "expect": {
+            "name": "Twitter",
+            "version": null,
+            "major": null,
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "Twitter",
+        "ua": "Mozilla/5.0 (iPad; CPU OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 Twitter for iPhone/10.34",
+        "expect": {
+            "name": "Twitter",
+            "version": "10.34",
+            "major": "10",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "UC Browser 15 on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 16; en-US; SM-S918B Build/BP2A.250605.031.A3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.6312.80 UCMobile/15.0.7.1383 Mobile Safari/537.36",
+        "expect": {
+            "name": "UCBrowser",
+            "version": "15.0.7.1383",
+            "major": "15"
+        }
+    },
+    {
+        "desc": "UC Browser on Windows - Issue #811",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 UCPC/1.1.0.12",
+        "expect": {
+            "name": "UCBrowser",
+            "version": "1.1.0.12",
             "major": "1"
         }
     },
@@ -1701,33 +2554,6 @@
         }
     },
     {
-        "desc": "WeChat on iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 8_4_1 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Mobile/12H321 MicroMessenger/6.3.6 NetType/WIFI Language/zh_CN",
-        "expect": {
-            "name": "WeChat",
-            "version": "6.3.6",
-            "major": "6"
-        }
-    },
-    {
-        "desc": "WeChat on Android",
-        "ua": "Mozilla/5.0 (Linux; U; Android 5.1; zh-cn; Lenovo K50-t5 Build/LMY47D) AppleWebKit/533.1 (KHTML, like Gecko)Version/4.0 MQQBrowser/5.4 TBS/025478 Mobile Safari/533.1 MicroMessenger/6.3.5.50_r1573191.640 NetType/WIFI Language/zh_CN",
-        "expect": {
-            "name": "WeChat",
-            "version": "6.3.5.50_r1573191.640",
-            "major": "6"
-        }
-    },
-    {
-        "desc": "WeiBo on Android",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/16A366 Weibo (iPhone8,2__weibo__8.9.3__iphone__os12.0)",
-        "expect": {
-            "name": "weibo",
-            "version": "8.9.3",
-            "major": "8"
-        }
-    },
-    {
         "desc": "Vivaldi",
         "ua": "Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.89 Vivaldi/1.0.83.38 Safari/537.36",
         "expect": {
@@ -1761,6 +2587,89 @@
             "name": "w3m",
             "version": "0.5.1",
             "major": "0"
+        }
+    },
+    {
+        "desc": "Waterfox",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:55.0) Gecko/20100101 Firefox/55.2.2 Waterfox/55.2.2",
+        "expect": {
+            "name": "Waterfox",
+            "version": "55.2.2",
+            "major": "55"
+        }
+    },
+    {
+        "desc": "WeChat on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 8_4_1 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Mobile/12H321 MicroMessenger/6.3.6 NetType/WIFI Language/zh_CN",
+        "expect": {
+            "name": "WeChat",
+            "version": "6.3.6",
+            "major": "6"
+        }
+    },
+    {
+        "desc": "WeChat on Android",
+        "ua": "Mozilla/5.0 (Linux; U; Android 5.1; zh-cn; Lenovo K50-t5 Build/LMY47D) AppleWebKit/533.1 (KHTML, like Gecko)Version/4.0 MQQBrowser/5.4 TBS/025478 Mobile Safari/533.1 MicroMessenger/6.3.5.50_r1573191.640 NetType/WIFI Language/zh_CN",
+        "expect": {
+            "name": "WeChat",
+            "version": "6.3.5.50_r1573191.640",
+            "major": "6"
+        }
+    },
+    {
+        "desc": "WeChat Desktop for Windows Built-in Browser",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36 MicroMessenger/6.5.2.501 NetType/WIFI WindowsWechat QBCore/3.43.901.400 QQBrowser/9.0.2524.400",
+        "expect": {
+            "name": "WeChat",
+            "version": "3.43.901.400",
+            "major": "3"
+        }
+    },
+    {
+        "desc": "WeChat Desktop for Windows Built-in Browser major version in 4",
+        "ua": "mozilla/5.0 (windows nt 10.0; wow64) applewebkit/537.36 (khtml, like gecko) chrome/53.0.2785.116 safari/537.36 qbcore/4.0.1301.400 qqbrowser/9.0.2524.400 mozilla/5.0 (windows nt 6.1; wow64) applewebkit/537.36 (khtml, like gecko) chrome/81.0.4044.138 safari/537.36 nettype/wifi micromessenger/7.0.20.1781(0x6700143b) windowswechat",
+        "expect": {
+            "name": "WeChat",
+            "version": "4.0.1301.400",
+            "major": "4"
+        }
+    },
+    {
+        "desc": "WeiBo on Android",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/16A366 Weibo (iPhone8,2__weibo__8.9.3__iphone__os12.0)",
+        "expect": {
+            "name": "weibo",
+            "version": "8.9.3",
+            "major": "8"
+        }
+    },
+    {
+        "desc": "Whale Browser",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.146 Whale/2.6.90.14 Safari/537.36",
+        "expect": {
+            "name": "Whale",
+            "version": "2.6.90.14",
+            "major": "2"
+        }
+    },
+    {
+        "desc": "WhatsApp on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 16; 2311DRK48G Build/BP2A.250605.031.A3; ) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/151.0.7922.83 Mobile Safari/537.36 WA4A/2.26.30.97",
+        "expect": {
+            "name": "WhatsApp",
+            "version": "2.26.30.97",
+            "major": "2",
+            "type": "inapp"
+        }
+    },
+    {
+        "desc": "WhatsApp on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1 [WAiOS/2.26.31]",
+        "expect": {
+            "name": "WhatsApp",
+            "version": "2.26.31",
+            "major": "2",
+            "type": "inapp"
         }
     },
     {
@@ -1836,478 +2745,23 @@
         }
     },
     {
-        "desc": "Puffin",
-        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; Lenovo P2a42 Build/MMB29M; en-us) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Mobile Safari/537.36 Puffin/6.0.8.15804AP",
+        "desc": "Zalo on iOS",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Zalo/20.05.01 Mobile/15E148",
         "expect": {
-            "name": "Puffin",
-            "version": "6.0.8.15804AP",
-            "major": "6"
-        }
-    },
-    {
-        "desc": "Microsoft Edge 0.1",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36 Edge/12.0",
-        "expect": {
-            "name": "Edge",
-            "version": "12.0",
-            "major": "12"
-        }
-    },
-    {
-        "desc": "Microsoft Edge 42",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.140 Safari/537.36 Edge/17.17134",
-        "expect": {
-            "name": "Edge",
-            "version": "17.17134",
-            "major": "17"
-        }
-    },
-    {
-        "desc": "Microsoft Edge 44",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.140 Safari/537.36 Edge/18.17763",
-        "expect": {
-            "name": "Edge",
-            "version": "18.17763",
-            "major": "18"
-        }
-    },
-    {
-        "desc": "Microsoft Edge 100",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.1108.55 Safari/537.36 Edg/100.0.1108.55",
-        "expect": {
-            "name": "Edge",
-            "version": "100.0.1108.55",
-            "major": "100"
-        }
-    },
-    {
-        "desc": "Microsoft Edge on iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 11_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/11.0 EdgiOS/42.1.1.0 Mobile/15F79 Safari/605.1.15",
-        "expect": {
-            "name": "Edge",
-            "version": "42.1.1.0",
-            "major": "42"
-        }
-    },
-    {
-        "desc": "Microsoft Edge on Android",
-        "ua": "Mozilla/5.0 (Linux; Android 8.0.0; G8441 Build/47.1.A.12.270) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.123 Mobile Safari/537.36 EdgA/42.0.0.2529",
-        "expect": {
-            "name": "Edge",
-            "version": "42.0.0.2529",
-            "major": "42"
-        }
-    },
-    {
-        "desc": "Microsoft Edge Chromium",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.48 Safari/537.36 Edg/74.1.96.24",
-        "expect": {
-            "name": "Edge",
-            "version": "74.1.96.24",
-            "major": "74"
-        }
-    },
-    {
-        "desc": "Iridium",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Iridium/43.8 Safari/537.36 Chrome/43.0.2357.132",
-        "expect": {
-            "name": "Iridium",
-            "version": "43.8",
-            "major": "43"
-        }
-    },
-    {
-        "desc": "Firefox iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 9_1 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) FxiOS/1.1 Mobile/13B143 Safari/601.1.46",
-        "expect": {
-            "name": "Firefox",
-            "version": "1.1",
-            "major": "1"
-        }
-    },
-    {
-        "desc": "Firefox on iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/112.0 Mobile/15E148 Safari/605.1.15",
-        "expect": {
-            "name": "Firefox",
-            "version": "112.0",
-            "major": "112"
-        }
-    },
-    {
-        "desc": "Firefox iOS using iPad",
-        "ua": "Mozilla/5.0 (iPad; CPU iPhone OS 8_3 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) FxiOS/1.0 Mobile/12F69 Safari/600.1.4",
-        "expect": {
-            "name": "Firefox",
-            "version": "1.0",
-            "major": "1"
-        }
-    },
-    {
-        "desc": "QQ on iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0_2 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A456 QQ/6.5.3.410 V1_IPH_SQ_6.5.3_1_APP_A Pixel/1080 Core/UIWebView NetType/WIFI Mem/26",
-        "expect": {
-            "name": "QQBrowser",
-            "version": "6.5.3.410",
-            "major": "6"
-        }
-    },
-    {
-        "desc": "QQ on Android",
-        "ua": "Mozilla/5.0 (Linux; Android 6.0; PRO 6 Build/MRA58K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/37.0.0.0 Mobile MQQBrowser/6.8 TBS/036824 Safari/537.36 V1_AND_SQ_6.5.8_422_YYB_D PA QQ/6.5.8.2910 NetType/WIFI WebP/0.3.0 Pixel/1080",
-        "expect": {
-            "name": "QQBrowser",
-            "version": "6.5.8.2910",
-            "major": "6"
-        }
-    },
-    {
-        "desc": "WeChat Desktop for Windows Built-in Browser",
-        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36 MicroMessenger/6.5.2.501 NetType/WIFI WindowsWechat QBCore/3.43.901.400 QQBrowser/9.0.2524.400",
-        "expect": {
-            "name": "WeChat",
-            "version": "3.43.901.400",
-            "major": "3"
-        }
-    },
-    {
-        "desc": "WeChat Desktop for Windows Built-in Browser major version in 4",
-        "ua": "mozilla/5.0 (windows nt 10.0; wow64) applewebkit/537.36 (khtml, like gecko) chrome/53.0.2785.116 safari/537.36 qbcore/4.0.1301.400 qqbrowser/9.0.2524.400 mozilla/5.0 (windows nt 6.1; wow64) applewebkit/537.36 (khtml, like gecko) chrome/81.0.4044.138 safari/537.36 nettype/wifi micromessenger/7.0.20.1781(0x6700143b) windowswechat",
-        "expect": {
-            "name": "WeChat",
-            "version": "4.0.1301.400",
-            "major": "4"
-        }
-    },
-    {
-        "desc": "Supposed not to be detected as WeChat",
-        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.124 Safari/537.36 qblink wegame.exe WeGame/5.1.1.11100 QBCore/3.70.107.400 QQBrowser/9.0.2524.400",
-        "expect": {
-            "name": "QQBrowser",
-            "version": "9.0.2524.400",
-            "major": "9"
-        }
-    },
-    {
-        "desc": "GSA on iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_2 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) GSA/30.1.161623614 Mobile/14F89 Safari/602.1",
-        "expect": {
-            "name": "GSA",
-            "version": "30.1.161623614",
-            "major": "30"
-        }
-    },
-    {
-        "desc": "Sogou Browser",
-        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.221 Safari/537.36 SE 2.X MetaSr 1.0",
-        "expect": {
-            "name": "Sogou Explorer",
-            "version": "1.0",
-            "major": "1"
-        }
-    },
-    {
-        "desc": "Sogou Mobile Browser",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_2 like Mac OS X) AppleWebKit/603.2.4 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30 SogouMSE,SogouMobileBrowser/3.7.4",
-        "expect": {
-            "name": "Sogou Mobile",
-            "version": "3.7.4",
-            "major": "3"
-        }
-    },
-    {
-        "desc": "LieBao Browser",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.154 Safari/537.36 LBBROWSER",
-        "expect": {
-            "name": "LBBROWSER"
-        }
-    },
-    {
-        "desc": "QQBrowserLite",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_1) AppleWebKit/602.2.14 (KHTML, like Gecko) Version/10.0.1 Safari/602.2.14 QQBrowserLite/1.1.0",
-        "expect": {
-            "name": "QQBrowserLite",
-            "version": "1.1.0",
-            "major": "1"
-        }
-    },
-    {
-        "desc": "Brave Browser",
-        "ua": "Brave/4.5.16 CFNetwork/893.13.1 Darwin/17.3.0 (x86_64)",
-        "expect": {
-            "name": "Brave",
-            "version": "4.5.16",
-            "major": "4"
-        }
-    },
-    {
-        "desc": "Whale Browser",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.146 Whale/2.6.90.14 Safari/537.36",
-        "expect": {
-            "name": "Whale",
-            "version": "2.6.90.14",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Electron",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Atom/1.41.0 Chrome/69.0.3497.128 Electron/4.2.7 Safari/537.36",
-        "expect": {
-            "name": "Electron",
-            "version": "4.2.7",
-            "major": "4"
-        }
-    },
-    {
-        "desc": "IE11 on Windows 7 (ua length >255)",
-        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64; APCPMS=^N201205020840572565478A37A6F9C41BD33F_9975^; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; InfoPath.3; .NET4.0C; .NET4.0E; MARKANYEPS#25118; Zoom 3.6.0; rv:11.0) like Gecko",
-        "expect": {
-            "name": "IE",
-            "version": "11.0",
-            "major": "11"
-        }
-    },
-    {
-        "desc": "LinkedIn",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [LinkedInApp]",
-        "expect": {
-            "name": "LinkedIn"
-        }
-    },
-    {
-        "desc": "Links in Linux",
-        "ua": "Links (2.xpre7; Linux 2.4.18 i586; x)",
-        "expect": {
-            "name": "Links",
-            "version": "2.xpre7",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Links in Mac",
-        "ua": "Links (2.1pre33; Darwin 8.11.0 Power Macintosh; 169x55)",
-        "expect": {
-            "name": "Links",
-            "version": "2.1pre33",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Links in NetBSD",
-        "ua": "Links (2.29; NetBSD 10.0 i386; GNU C 10.5; x)",
-        "expect": {
-            "name": "Links",
-            "version": "2.29",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Links in FreeBSD",
-        "ua": "Links (2.1pre15; FreeBSD 5.3-RELEASE i386; 196x84)",
-        "expect": {
-            "name": "Links",
-            "version": "2.1pre15",
-            "major": "2"
-        }
-    },
-    {
-        "desc": "Safari including comma in minor version number",
-        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6,2 Safari/605.1.15",
-        "expect": {
-            "name": "Safari",
-            "version": "15.6,2",
-            "major": "15"
-        }
-    },
-    {
-        "desc": "Mobile Safari including comma in minor version number",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6,2 Mobile/15E148 Safari/604.1",
-        "expect": {
-            "name": "Mobile Safari",
-            "version": "15.6,2",
-            "major": "15"
-        }
-    },
-    {
-        "desc": "Cobalt 23 Master",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/23.master.0.0-devel (unlike Gecko) v8/8.8.278.8-jit gles Starboard/15",
-        "expect": {
-            "name": "Cobalt",
-            "version": "23.0.0",
-            "major": "23"
-        }
-    },
-    {
-        "desc": "Cobalt 23 LTS",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/23.lts.1.0-qa (unlike Gecko) v8/8.8.278.8-jit gles Starboard/15",
-        "expect": {
-            "name": "Cobalt",
-            "version": "23.1.0",
-            "major": "23"
-        }
-    },
-    {
-        "desc": "Cobalt 11",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/11.0-qa (unlike Gecko) Starboard/6",
-        "expect": {
-            "name": "Cobalt",
-            "version": "11.0",
-            "major": "11"
-        }
-    },
-    {
-        "desc": "Cobalt 9",
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) Cobalt/9.0-qa (unlike Gecko) Starboard/4",
-        "expect": {
-            "name": "Cobalt",
-            "version": "9.0",
-            "major": "9"
-        }
-    },
-    {
-        "desc": "KakaoTalk App Android",
-        "ua": "Mozilla/5.0 (Linux; Android 12; SM-G988N Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.79 Mobile Safari/537.36;KAKAOTALK 2409760",
-        "expect": {
-            "name": "KAKAOTALK",
-            "version": "2409760",
-            "major": "2409760"
-        }
-    },
-    {
-        "desc": "KakaoStory App Android",
-        "ua": "Mozilla/5.0 (Linux; Android 12; SM-G988N Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.79 Mobile Safari/537.36 KAKAOSTORY/6.8.3_21046",
-        "expect": {
-            "name": "KAKAOSTORY",
-            "version": "6.8.3_21046",
-            "major": "6"
-        }
-    },
-    {
-        "desc": "KakaoTalk App iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU; iPhone OS 15_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 BizWebView KAKAOTALK 9.7.6",
-        "expect": {
-            "name": "KAKAOTALK",
-            "version": "9.7.6",
-            "major": "9"
-        }
-    },
-    {
-        "desc": "Naver App Android",
-        "ua": "Mozilla/5.0 (Linux; Android 12; SM-G988N Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.232 Whale/1.0.0.0 Crosswalk/26.90.3.21 Mobile Safari/537.36 NAVER(inapp; search; 1010; 11.11.2)",
-        "expect": {
-            "name": "NAVER",
-            "version": "11.11.2",
-            "major": "11"
-        }
-    },
-    {
-        "desc": "Naver App iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0 Mobile/15E148 Safari/605.1 NAVER(inapp; search; 720; 10.25.0; 11PRO)",
-        "expect": {
-            "name": "NAVER",
-            "version": "10.25.0",
-            "major": "10"
-        }
-    },
-    {
-        "desc": "Daum App Android",
-        "ua": "Mozilla/5.0 (Linux; Android 11; SM-G970N Build/RP1A.200720.012; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36 DaumApps/7.5.0 DaumDevice/mobile",
-        "expect": {
-            "name": "Daum",
-            "version": "7.5.0",
-            "major": "7",
+            "name": "Zalo",
+            "version": "20.05.01",
+            "major": "20",
             "type": "inapp"
         }
     },
     {
-        "desc": "Daum App iOS",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Safari/605.1.15 Mobile/15E148 DaumApps/7.5.1 DaumDevice/mobile",
+        "desc": "Zalo on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 10; Vsmart Live Build/QKQ1.190918.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/78.0.3904.108 Mobile Safari/537.36 Zalo/20.04.02.r1",
         "expect": {
-            "name": "Daum",
-            "version": "7.5.1",
-            "major": "7",
+            "name": "Zalo",
+            "version": "20.04.02.r1",
+            "major": "20",
             "type": "inapp"
-        }
-    },
-    {
-        "desc": "TikTok",
-        "ua": "Mozilla/5.0 (Linux; Android 11; 21061119AG Build/RP1A.200720.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/92.0.4515.131 Mobile Safari/537.36 trill_2022109040 JsSdk/1.0 NetType/MOBILE Channel/googleplay AppName/musical_ly app_version/21.9.4 ByteLocale/ru-RU ByteFullLocale/ru-RU Region/KG BytedanceWebview/d8a21c6",
-        "expect": {
-            "name": "TikTok",
-            "version": "21.9.4",
-            "major": "21"
-        }
-    },
-    {
-        "desc": "TikTok",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 musical_ly_21.1.0 JsSdk/2.0 NetType/4G Channel/App Store ByteLocale/ru Region/RU ByteFullLocale/ru-RU isDarkMode/1 WKWebView/1 BytedanceWebview/d8a21c6",
-        "expect": {
-            "name": "TikTok",
-            "version": "21.1.0",
-            "major": "21"
-        }
-    },
-    {
-        "desc": "TikTok",
-        "ua": "Mozilla/5.0 (Linux; Android 10; STK-LX1 Build/HONORSTK-LX1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/110.0.5481.153 Mobile Safari/537.36 musical_ly_2022803040 JsSdk/1.0 NetType/WIFI Channel/huaweiadsglobal_int AppName/musical_ly app_version/28.3.4 ByteLocale/en ByteFullLocale/en Region/IQ Spark/1.2.7-alpha.8 AppVersion/28.3.4 PIA/1.5.11 BytedanceWebview/d8a21c6",
-        "expect": {
-            "name": "TikTok",
-            "version": "28.3.4",
-            "major": "28"
-        }
-    },
-    {
-        "desc": "Chrome Mobile",
-        "ua": "Mozilla/5.0 (Linux; Android 7.1.2; Nexus 5X Build/N2G47W) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36",
-        "expect": {
-            "name": "Chrome",
-            "version": "58.0.3029.83",
-            "major": "58"
-        }
-    },
-    {
-        "desc": "Firefox Mobile",
-        "ua": "Mozilla/5.0 (Linux; Android 7.1.2; Nexus 5X Build/N2G47W) AppleWebKit/537.36 (KHTML, like Gecko) FxiOS/7.5b3349 Mobile/14F89 Safari/603.2.4",
-        "expect": {
-            "name": "Firefox",
-            "version": "7.5b3349",
-            "major": "7"
-        }
-    },
-    {
-        "desc": "Firefox Mobile",
-        "ua": "Mozilla/5.0 (Android 5.0; Mobile; rv:41.0) Gecko/41.0 Firefox/41.0",
-        "expect": {
-            "name": "Firefox",
-            "version": "41.0",
-            "major": "41"
-        }
-    },
-    {
-        "desc": "Snapchat",
-        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/15E148 Snapchat/12.33.0.36 (like Safari/8614.1.25.0.31, panda)",
-        "expect": {
-            "name": "Snapchat",
-            "version": "12.33.0.36",
-            "major": "12"
-        }
-    },
-    {
-        "desc": "Twitter",
-        "ua": "Mozilla/5.0 (Linux; Android 13; CPH2531 Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/123.0.6312.120 Mobile Safari/537.36 TwitterAndroid",
-        "expect": {
-            "name": "Twitter",
-            "version": "undefined",
-            "major": "undefined"
-        }
-    },
-    {
-        "desc": "Twitter",
-        "ua": "Mozilla/5.0 (iPad; CPU OS 15_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H12 Twitter for iPhone/10.34",
-        "expect": {
-            "name": "Twitter",
-            "version": "10.34",
-            "major": "10"
         }
     }
 ]

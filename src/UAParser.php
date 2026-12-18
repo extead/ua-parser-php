@@ -1,142 +1,175 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Extead\UAParser;
 
-/**
- * Class UAParser
- * @package Extead\UAParser
- */
-class UAParser
+final class UAParser
 {
-    const LIBVERSION = Rules::VERSION;
-    const _EMPTY = '';
-    const UNKNOWN = '?';
-    const FUNC_TYPE = 'function';
-    const UNDEF_TYPE = 'undefined';
-    const OBJ_TYPE = 'object';
-    const STR_TYPE = 'string';
-    const MAJOR = 'major'; // deprecated
-    const MODEL = 'model';
-    const NAME = 'name';
-    const TYPE = 'type';
-    const VENDOR = 'vendor';
-    const VERSION = 'version';
-    const ARCHITECTURE = 'architecture';
-    const CONSOLE = 'console';
-    const MOBILE = 'mobile';
-    const TABLET = 'tablet';
-    const SMARTTV = 'smarttv';
-    const WEARABLE = 'wearable';
-    const EMBEDDED = 'embedded';
+    public const LIBVERSION = Rules::VERSION;
 
-    private $ua;
-    private $rgxmap;
-    private $mapper;
-    private $util;
+    private string $ua;
+    private ?int $mask = null;
+    private Mapper $mapper;
+    private ?ClientHints $hints = null;
 
-    public function __construct($uastring = null, $extensions = null)
+    public function __construct(?string $uastring = null, string|array $extensions = [])
     {
         $this->mapper = new Mapper();
-        $this->util = new Util();
-        $this->rgxmap = Rules::all();
-
-        if (is_array($uastring) || is_object($uastring)) {
-            $extensions = $uastring;
-            $uastring = null;
-        }
-        if ($extensions) {
-            $this->rgxmap = $this->util->extend($this->rgxmap, (array) $extensions);
-        }
-        if ($uastring === null && isset($_SERVER['HTTP_USER_AGENT'])) {
-            $uastring = $_SERVER['HTTP_USER_AGENT'];
-        }
-        $this->setUA($uastring);
+        $this->useExtension($extensions);
+        $this->setUA($uastring ?? $_SERVER['HTTP_USER_AGENT'] ?? '');
     }
 
-    /**
-     * @return array
-     */
-    public function getBrowser()
+    /** Accept HTTP header names or PHP's HTTP_* server keys. */
+    public static function fromHeaders(array $headers, string|array $extensions = []): self
     {
-        $browser = ['name' => null, 'version' => null];
-        $this->mapper->rgx($browser, $this->ua, $this->rgxmap['browser']);
-        $browser['major'] = $this->util->major($browser['version']);
-        return $browser;
+        $headers = array_change_key_case($headers);
+        $ua = $headers['user-agent'] ?? $headers['http_user_agent'] ?? '';
+        return (new self($ua, $extensions))->withClientHints($headers);
     }
 
-    /**
-     * @return array
-     */
-    public function getCPU()
+    public function withClientHints(array $headers): self
     {
-        $cpu = ['architecture' => null];
-        $this->mapper->rgx($cpu, $this->ua, $this->rgxmap['cpu']);
-        return $cpu;
+        $copy = clone $this;
+        $copy->mapper = clone $this->mapper;
+        $copy->hints = new ClientHints($headers);
+        return $copy;
     }
 
-    /**
-     * @return array
-     */
-    public function getDevice()
+    public function useExtension(string|array $extension): self
     {
-        $device = ['vendor' => null, 'model' => null, 'type' => null];
-        $this->mapper->rgx($device, $this->ua, $this->rgxmap['device']);
-        return $device;
+        $this->mapper->extend($extension);
+        return $this;
     }
 
-    /**
-     * @return array
-     */
-    public function getEngine()
+    public function setUA(string $ua): self
     {
-        $engine = ['name' => null, 'version' => null];
-        $this->mapper->rgx($engine, $this->ua, $this->rgxmap['engine']);
-        return $engine;
+        $this->hints = null;
+        $this->mask = null;
+        $this->ua = substr(ltrim($ua), 0, Rules::MAX_LENGTH);
+        return $this;
     }
 
-    /**
-     * @return array
-     */
-    public function getOS()
-    {
-        $os = ['name' => null, 'version' => null];
-        $this->mapper->rgx($os, $this->ua, $this->rgxmap['os']);
-        return $os;
-    }
-
-    /**
-     * @return array
-     */
-    public function getResult()
-    {
-        return [
-            'ua' => $this->getUA(),
-            'browser' => $this->getBrowser(),
-            'engine' => $this->getEngine(),
-            'os' => $this->getOS(),
-            'device' => $this->getDevice(),
-            'cpu' => $this->getCPU()
-        ];
-    }
-
-    /**
-     * @return null|string
-     */
-    public function getUA()
+    public function getUA(): string
     {
         return $this->ua;
     }
 
-    /**
-     * @param $ua
-     * @return $this
-     */
-    public function setUA($ua)
+    public static function parseBrowser(string $ua): array
     {
-        if (is_string($ua) && strlen($ua) > Rules::MAX_LENGTH) {
-            $ua = substr(ltrim($ua), 0, Rules::MAX_LENGTH);
+        $ua = \substr(\ltrim($ua), 0, Rules::MAX_LENGTH);
+        return Browser::standard($ua) ?? self::withMajor(Mapper::browser($ua, Browser::EMPTY_RESULT));
+    }
+
+    public function getBrowser(): array
+    {
+        if (!$this->mapper->hasBrowserExtensions() && $this->hints === null) {
+            return self::parseBrowser($this->ua);
         }
-        $this->ua = $ua;
-        return $this;
+        $browser = $this->mapper->parse('browser', $this->ua, Browser::EMPTY_RESULT, $this->mask);
+        return self::withMajor($this->hints?->browser($browser) ?? $browser);
+    }
+
+    private static function withMajor(array $browser): array
+    {
+        $version = $browser['version'];
+        if ($version !== null) {
+            $major = \explode('.', $version, 2)[0];
+            $browser['major'] = \preg_replace('/[^0-9]/', '', $major);
+        }
+        return $browser;
+    }
+
+    private function candidates(): int
+    {
+        return $this->mask ??= PHP_INT_SIZE < 8 ? -1 : PlatformMatcher::candidates($this->ua);
+    }
+
+    public function getCPU(): array
+    {
+        $cpu = $this->mapper->parse('cpu', $this->ua, ['architecture' => null], $this->mask);
+        return $this->hints?->cpu($cpu, $this->mapper) ?? $cpu;
+    }
+
+    public function getDevice(): array
+    {
+        $device = $this->mapper->parse('device', $this->ua, ['vendor' => null, 'model' => null, 'type' => null], $this->candidates());
+        return $this->hints?->device($device, $this->mapper) ?? $device;
+    }
+
+    public function getEngine(): array
+    {
+        $engine = $this->mapper->parse('engine', $this->ua, ['name' => null, 'version' => null], $this->mask);
+        return $this->hints?->engine($engine) ?? $engine;
+    }
+
+    public function getOS(): array
+    {
+        $os = $this->mapper->parse('os', $this->ua, ['name' => null, 'version' => null], $this->mask);
+        // Newer Safari releases can freeze the iOS token at 18.x.
+        if ($os['name'] === 'iOS' && preg_match('/^1[89]\D/', $os['version'] ?? '')
+            && preg_match('~\) Version/(\d+[\d.]*)~', $this->ua, $match) && (int) $match[1] >= 26) {
+            $os['version'] = $match[1];
+        }
+        return $this->hints?->os($os) ?? $os;
+    }
+
+    // Only called after Browser::standard has validated the entire string.
+    // Model-bearing Android UAs can match vendor rules anywhere in the model.
+    private function standardHardware(): ?array
+    {
+        $ua = $this->ua;
+        if (str_starts_with($ua, 'Mozilla/5.0 (Windows NT ')) {
+            $cpu = str_contains($ua, 'Win64') || str_contains($ua, 'WOW64') ? 'amd64' : null;
+            $type = str_contains($ua, ' Mobile Safari/') ? 'mobile' : null;
+            return [['vendor' => null, 'model' => null, 'type' => $type], ['architecture' => $cpu]];
+        }
+        $device = match (true) {
+            str_starts_with($ua, 'Mozilla/5.0 (Macintosh;') => ['vendor' => 'Apple', 'model' => 'Macintosh', 'type' => null],
+            str_starts_with($ua, 'Mozilla/5.0 (iPhone;') => ['vendor' => 'Apple', 'model' => 'iPhone', 'type' => 'mobile'],
+            str_starts_with($ua, 'Mozilla/5.0 (iPad;') => ['vendor' => 'Apple', 'model' => 'iPad', 'type' => 'tablet'],
+            str_contains($ua, '; K)') && str_contains($ua, ' Mobile Safari/')
+                => ['vendor' => null, 'model' => 'K', 'type' => 'mobile'],
+            default => null,
+        };
+        return $device === null ? null : [$device, ['architecture' => null]];
+    }
+
+    public function getResult(): array
+    {
+        if ($this->hints === null && !$this->mapper->hasExtensions()) {
+            $browser = Browser::standard($this->ua);
+            $hardware = $browser === null ? null : $this->standardHardware();
+            $browser ??= self::withMajor(Mapper::browser($this->ua, Browser::EMPTY_RESULT));
+        }
+        if (!isset($hardware)) {
+            $this->candidates();
+        }
+        return [
+            'ua' => $this->ua,
+            'browser' => $browser ?? $this->getBrowser(),
+            'engine' => $this->getEngine(),
+            'os' => $this->getOS(),
+            'device' => $hardware[0] ?? $this->getDevice(),
+            'cpu' => $hardware[1] ?? $this->getCPU(),
+        ];
+    }
+
+    public function isBot(): bool
+    {
+        $type = Mapper::botBrowser($this->ua, Mapper::BOT_GROUPS, Browser::EMPTY_RESULT, $this->candidates())['type'];
+        return in_array($type, ['cli', 'crawler', 'fetcher', 'library'], true);
+    }
+
+    public function isAICrawler(): bool
+    {
+        $name = Mapper::botBrowser($this->ua, ['Crawlers'], Browser::EMPTY_RESULT, $this->candidates())['name'];
+        return in_array(strtolower($name ?? ''), Rules::AI_CRAWLERS, true);
+    }
+
+    public function isAIAssistant(): bool
+    {
+        $name = Mapper::botBrowser($this->ua, ['Fetchers'], Browser::EMPTY_RESULT, $this->candidates())['name'];
+        return in_array(strtolower($name ?? ''), Rules::AI_ASSISTANTS, true);
     }
 }
