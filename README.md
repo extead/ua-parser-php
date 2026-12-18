@@ -120,6 +120,3 @@ engine and CPU rules. Bot detection can reuse it for the same input.
 For certain complete standard layouts without extensions or Client Hints,
 the parser derives hardware fields directly after validating the browser
 layout. The OS and engine still use their regular rules.
-
-Performance comparisons live in the separate `ua-parser-php-benchmarks`
-repository. Place it beside this checkout to benchmark the current source.
