@@ -12,6 +12,15 @@ The separate 1.x branch follows the MIT upstream releases
 and is available under GPL-2.0-only OR MIT. Keep all 2.x-derived code,
 data and tests on this branch.
 
+## Benchmarks
+
+The [benchmark suite](https://github.com/extead/ua-parser-php-benchmarks#readme)
+compares PHP parsers on 1,534 distinct User-Agent strings. The first chart
+measures browser and major version detection. The second adds OS and device
+model detection. Both show median time per User-Agent. Lower is faster.
+
+[![Browser-only and full parsing time per User-Agent across PHP parsers](https://raw.githubusercontent.com/extead/ua-parser-php-benchmarks/main/comparison.svg)](https://github.com/extead/ua-parser-php-benchmarks#readme)
+
 ## Installation
 
 For a tagged 2.x release, use `composer require extead/ua-parser-php:^2.0`.
