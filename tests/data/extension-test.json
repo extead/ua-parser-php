@@ -1,0 +1,4878 @@
+[
+    {
+        "group": "cli",
+        "desc": "curl",
+        "ua": "curl/7.38.0",
+        "expect": {
+            "name": "curl",
+            "version": "7.38.0",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "ELinks",
+        "ua": "ELinks/0.11.4-3-lite (textmode; Debian; Linux 2.6.26-1-686 i686;",
+        "expect": {
+            "name": "ELinks",
+            "version": "0.11.4-3-lite",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "ELinks",
+        "ua": "ELinks (0.11.3; Linux 2.6.23-hardened-r4 i686; 166x55)",
+        "expect": {
+            "name": "ELinks",
+            "version": "0.11.3",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "HTTPie",
+        "ua": "HTTPie/0.9.9",
+        "expect": {
+            "name": "HTTPie",
+            "version": "0.9.9",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "lynx",
+        "ua": "Lynx 2.8.8dev.3",
+        "expect": {
+            "name": "Lynx",
+            "version": "2.8.8dev.3",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "lynx",
+        "ua": "Lynx/2.6",
+        "expect": {
+            "name": "Lynx",
+            "version": "2.6",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "PowerShell",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.15063; en-US) PowerShell/6.0.0",
+        "expect": {
+            "name": "PowerShell",
+            "version": "6.0.0",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "PowerShell",
+        "ua": "Mozilla/5.0 (Windows NT; Windows NT 10.0; de-DE) WindowsPowerShell/5.1.19041.5737",
+        "expect": {
+            "name": "PowerShell",
+            "version": "5.1.19041.5737",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "cli",
+        "desc": "wget",
+        "ua": "Wget/1.21.1",
+        "expect": {
+            "name": "Wget",
+            "version": "1.21.1",
+            "type": "cli"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "360Spider",
+        "ua": "Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Trident/5.0); 360Spider",
+        "expect": {
+            "name": "360Spider",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AdIdxBot",
+        "ua": "Mozilla/5.0 (compatible; adidxbot/2.0; +http://www.bing.com/bingbot.htm)",
+        "expect": {
+            "name": "adidxbot",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AdsBot Mobile Web",
+        "ua": "AdsBot-Google (+http://www.google.com/adsbot.html)",
+        "expect": {
+            "name": "AdsBot-Google",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AdsBot Mobile Web",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.96 Mobile Safari/537.36 (compatible; AdsBot-Google-Mobile; +http://www.google.com/mobile/adsbot.html)",
+        "expect": {
+            "name": "AdsBot-Google-Mobile",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AdSense",
+        "ua": "Mediapartners-Google",
+        "expect": {
+            "name": "Mediapartners-Google",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AhrefsBot",
+        "ua": "Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)",
+        "expect": {
+            "name": "AhrefsBot",
+            "version": "7.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AI2Bot",
+        "ua": "Mozilla/5.0 (compatible) AI2Bot (+https://www.allenai.org/crawler)",
+        "expect": {
+            "name": "AI2Bot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "aiHitBot",
+        "ua": "Mozilla/5.0 (compatible; aiHitBot/2.9; +https://www.aihitdata.com/about)",
+        "expect": {
+            "name": "aiHitBot",
+            "version": "2.9",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Algolia Crawler",
+        "ua": "Algolia Crawler/v2.183.0",
+        "expect": {
+            "name": "Algolia Crawler",
+            "version": "v2.183.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Algolia Crawler Renderscript",
+        "ua": "Algolia Crawler Renderscript",
+        "expect": {
+            "name": "Algolia Crawler Renderscript",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Applebot",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 8_1 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12B410 Safari/600.1.4 (Applebot/0.1;+http://www.apple.com/go/applebot)",
+        "expect": {
+            "name": "Applebot",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Applebot-Extended",
+        "ua": "Applebot-Extended",
+        "expect": {
+            "name": "Applebot-Extended",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Amazonbot",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/600.2.5 (KHTML, like Gecko) Version/8.0.2 Safari/600.2.5 (Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot)",
+        "expect": {
+            "name": "Amazonbot",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Amzn-SearchBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-SearchBot/0.1) Chrome/119.0.6045.214 Safari/537.36",
+        "expect": {
+            "name": "Amzn-SearchBot",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Anthropic AI",
+        "ua": "anthropic-ai",
+        "expect": {
+            "name": "anthropic-ai",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Archive.org Bot",
+        "ua": "ia_archiver/8.1 (Windows 2000 1.9; en-US;)",
+        "expect": {
+            "name": "ia_archiver",
+            "version": "8.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Archive.org Bot",
+        "ua": "Mozilla/5.0 (compatible; archive.org_bot/3.3.0 +https://archive.org/details/archive.org_bot)",
+        "expect": {
+            "name": "archive.org_bot",
+            "version": "3.3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "atlassian-bot",
+        "ua": "atlassian-bot",
+        "expect": {
+            "name": "atlassian-bot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Audisto Crawler",
+        "ua": "Audisto Crawler (mobile; +https://audisto.com/bot)",
+        "expect": {
+            "name": "Audisto Crawler",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Audisto Crawler",
+        "ua": "Audisto Crawler (desktop; +https://audisto.com/bot)",
+        "expect": {
+            "name": "Audisto Crawler",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Audisto Crawler",
+        "ua": "Audisto Crawler (mobile; essential; +https://audisto.com/bot)",
+        "expect": {
+            "name": "Audisto Crawler",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Audisto Crawler",
+        "ua": "Audisto Crawler (desktop; essential; +https://audisto.com/bot)",
+        "expect": {
+            "name": "Audisto Crawler",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AwarioBot",
+        "ua": "Mozilla/5.0 (compatible; AwarioBot/1.0; +https://awario.com/bots.html)",
+        "expect": {
+            "name": "AwarioBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AwarioSmartBot",
+        "ua": "AwarioSmartBot/1.0 (+https://awario.com/bots.html; bots@awario.com)",
+        "expect": {
+            "name": "AwarioSmartBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "AwarioRssBot",
+        "ua": "AwarioRssBot/1.0 (+https://awario.com/bots.html; bots@awario.com)",
+        "expect": {
+            "name": "AwarioRssBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baidu ADS",
+        "ua": "Baidu-ADS",
+        "expect": {
+            "name": "Baidu-ADS",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider",
+        "ua": "Mozilla/5.0 (compatible; Baiduspider/2.0; +http://www.baidu.com/search/spider.html)",
+        "expect": {
+            "name": "Baiduspider",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-ads",
+        "ua": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:17.0; Baiduspider-ads) Gecko/17.0 Firefox/17.0",
+        "expect": {
+            "name": "Baiduspider-ads",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-cpro",
+        "ua": "Mozilla/5.0 (compatible; Baiduspider-cpro; +http://www.baidu.com/search/spider.html)",
+        "expect": {
+            "name": "Baiduspider-cpro",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-favo",
+        "ua": "Baiduspider-favo",
+        "expect": {
+            "name": "Baiduspider-favo",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-image",
+        "ua": "Baiduspider-image+(+http://www.baidu.com/search/spider.htm)",
+        "expect": {
+            "name": "Baiduspider-image",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-news",
+        "ua": "Baiduspider-news",
+        "expect": {
+            "name": "Baiduspider-news",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-render",
+        "ua": "Mozilla/5.0 (compatible; Baiduspider-render/2.0; +http://www.baidu.com/search/spider.html)",
+        "expect": {
+            "name": "Baiduspider-render",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Baiduspider-video",
+        "ua": "Baiduspider-video",
+        "expect": {
+            "name": "Baiduspider-video",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Bingbot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/",
+        "expect": {
+            "name": "bingbot",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "BLEXBot",
+        "ua": "Mozilla/5.0 (compatible; BLEXBot/1.0; +http://webmeup-crawler.com/)",
+        "expect": {
+            "name": "BLEXBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "BorderxBot",
+        "ua": "Mozilla/5.0 (compatible; BorderxBot/1.0; +https://www.nubestore.ai/borderxbot.html)",
+        "expect": {
+            "name": "BorderxBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "botify",
+        "ua": "Desktop: Mozilla/5.0 (compatible; botify; http://botify.com)",
+        "expect": {
+            "name": "botify",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Bravebot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Bravebot/1.0; +https://search.brave.com/help/brave-search-crawler) Chrome/W.X.Y.Z Safari/537.36",
+        "expect": {
+            "name": "Bravebot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "BrightEdge Crawler",
+        "ua": "BrightEdge Crawler/1.0 (crawler@brightedge.com)",
+        "expect": {
+            "name": "BrightEdge Crawler",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Bytespider",
+        "ua": "Mozilla/5.0 (Linux; Android 8.0; Pixel 2 Build/OPD3.170816.012) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.1511.1269 Mobile Safari/537.36; Bytespider",
+        "expect": {
+            "name": "Bytespider",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "ClaudeBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)",
+        "expect": {
+            "name": "ClaudeBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "CCBot",
+        "ua": "CCBot/1.0 (+https://commoncrawl.org/bot.html)",
+        "expect": {
+            "name": "CCBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "ChatGLM-Spider",
+        "ua": "Mozilla/5.0 (compatible; ChatGLM-Spider/1.0; +https://chatglm.cn/)",
+        "expect": {
+            "name": "ChatGLM-Spider",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Claude-SearchBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-SearchBot/1.0; +Claude-SearchBot@anthropic.com)",
+        "expect": {
+            "name": "Claude-SearchBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "ClaudeWeb",
+        "ua": "Claude-Web/1.0 (web crawler; +https://www.anthropic.com/; bots@anthropic.com)",
+        "expect": {
+            "name": "Claude-Web",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Cloudflare AutoRAG",
+        "ua": "Cloudflare-AutoRAG (https://developers.cloudflare.com/autorag; autorag@cloudflare.com)",
+        "expect": {
+            "name": "Cloudflare-AutoRAG",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Cloudflare Crawler",
+        "ua": "CloudflareBrowserRenderingCrawler/1.0",
+        "expect": {
+            "name": "CloudflareBrowserRenderingCrawler",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Coc Coc Bot (web)",
+        "ua": "Mozilla/5.0 (compatible; coccocbot-web/1.0; +http://help.coccoc.com/searchengine)",
+        "expect": {
+            "name": "coccocbot-web",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Coc Coc Bot (image)",
+        "ua": "Mozilla/5.0 (compatible; coccocbot-image/1.0; +http://help.coccoc.com/searchengine)",
+        "expect": {
+            "name": "coccocbot-image",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "cohere-training-data-crawler",
+        "ua": "cohere-training-data-crawler (+crawler@cohere.ai)",
+        "expect": {
+            "name": "cohere-training-data-crawler",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "contxbot",
+        "ua": "Mozilla/5.0 (compatible;contxbot/1.0)",
+        "expect": {
+            "name": "contxbot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Cotoyogi",
+        "ua": "Mozilla/5.0 (compatible; Cotoyogi/4.0; +https://ds.rois.ac.jp/center8/crawler/)",
+        "expect": {
+            "name": "Cotoyogi",
+            "version": "4.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Coveobot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) (compatible; Coveobot/2.0;+http://www.coveo.com/bot.html)",
+        "expect": {
+            "name": "Coveobot",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "CriteoBot",
+        "ua": "CriteoBot/0.1 (+https://www.criteo.com/criteo-crawler/)",
+        "expect": {
+            "name": "CriteoBot",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "DataForSEO",
+        "ua": "Mozilla/5.0 (compatible; DataForSeoBot; +https://dataforseo.com/dataforseo-bot)",
+        "expect": {
+            "name": "DataForSeoBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Daum",
+        "ua": "Mozilla/5.0 (compatible; MSIE or Firefox mutant;) Daum 4.1",
+        "expect": {
+            "name": "Daum",
+            "version": "4.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Daumoa",
+        "ua": "Mozilla/5.0 (compatible; MSIE or Firefox mutant; not on Windows server;) Daumoa 4.0",
+        "expect": {
+            "name": "Daumoa",
+            "version": "4.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Daumoa-image",
+        "ua": "Mozilla/5.0 (compatible; MSIE or Firefox mutant; not on Windows server;) Daumoa-image/1.0",
+        "expect": {
+            "name": "Daumoa-image",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "DeepSeekBot",
+        "ua": "DeepSeekBot",
+        "expect": {
+            "name": "DeepSeekBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Diffbot",
+        "ua": "Diffbot/0.1",
+        "expect": {
+            "name": "Diffbot",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Dotbot",
+        "ua": "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)",
+        "expect": {
+            "name": "DotBot",
+            "version": "1.2",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "DuckDuckBot",
+        "ua": "DuckDuckBot/1.1; ( http://duckduckgo.com/duckduckbot.html)",
+        "expect": {
+            "name": "DuckDuckBot",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "DuckDuckGo-Favicons-Bot",
+        "ua": "DuckDuckGo-Favicons-Bot/1.0",
+        "expect": {
+            "name": "DuckDuckGo-Favicons-Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Elastic",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/124.0.6367.29 Safari/537.36 Elastic/Synthetics",
+        "expect": {
+            "name": "Elastic",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Exabot",
+        "ua": "Mozilla/5.0 (compatible; Exabot/3.0; +http://www.exabot.com/go/robot)",
+        "expect": {
+            "name": "Exabot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "FacebookBot",
+        "ua": "Mozilla/5.0 (compatible; FacebookBot/1.0; +https://developers.facebook.com/docs/sharing/webmasters/facebookbot/",
+        "expect": {
+            "name": "FacebookBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "FacebookExternalHit",
+        "ua": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+        "expect": {
+            "name": "facebookexternalhit",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "FacebookExternalHit",
+        "ua": "facebookcatalog/1.0",
+        "expect": {
+            "name": "facebookcatalog",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "FirecrawlAgent",
+        "ua": "Mozilla/5.0 (compatible; FirecrawlAgent/1.0)",
+        "expect": {
+            "name": "FirecrawlAgent",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "FishBot",
+        "ua": "FishBot",
+        "expect": {
+            "name": "FishBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Freespoke",
+        "ua": "Mozilla/5.0 (compatible; Freespoke/2.0; +https://docs.freespoke.com/search/bot)",
+        "expect": {
+            "name": "Freespoke",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "APIs-Google",
+        "ua": "APIs-Google (+https://developers.google.com/webmasters/APIs-Google.html)",
+        "expect": {
+            "name": "APIs-Google",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Googlebot-Video",
+        "ua": "Googlebot-Video/1.0",
+        "expect": {
+            "name": "Googlebot-Video",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Googlebot",
+        "ua": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+        "expect": {
+            "name": "Googlebot",
+            "version": "2.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Googlebot Image",
+        "ua": "Googlebot-Image/1.0",
+        "expect": {
+            "name": "Googlebot-Image",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Googlebot Video",
+        "ua": "Googlebot-Video/1.0",
+        "expect": {
+            "name": "Googlebot-Video",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Googlebot News",
+        "ua": "Googlebot-News/1.0",
+        "expect": {
+            "name": "Googlebot-News",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Google Storebot",
+        "ua": "Storebot-Google/1.0",
+        "expect": {
+            "name": "Storebot-Google",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Google InspectionTool",
+        "ua": "Mozilla/5.0 (compatible; Google-InspectionTool/1.0;)",
+        "expect": {
+            "name": "Google-InspectionTool",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "GoogleOther",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GoogleOther) Chrome/41.0.2272.96 Safari/537.36",
+        "expect": {
+            "name": "GoogleOther",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "GoogleOther-Image",
+        "ua": "GoogleOther-Image/1.0",
+        "expect": {
+            "name": "GoogleOther-Image",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "GoogleOther-Video",
+        "ua": "GoogleOther-Video/1.0",
+        "expect": {
+            "name": "GoogleOther-Video",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Google-CloudVertexBot",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.7204.183 Mobile Safari/537.36 (compatible; Google-CloudVertexBot; +https://cloud.google.com/enterprise-search)",
+        "expect": {
+            "name": "Google-CloudVertexBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Google-NotebookLM",
+        "ua": "Google-NotebookLM",
+        "expect": {
+            "name": "Google-NotebookLM",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Google-Safety",
+        "ua": "Google-Safety",
+        "expect": {
+            "name": "Google-Safety",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "GPTBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.0; +https://openai.com/gptbot)",
+        "expect": {
+            "name": "GPTBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Headline",
+        "ua": "Mozilla/5.0 (compatible; ev-crawler/1.0; +https://headline.com/legal/crawler)",
+        "expect": {
+            "name": "Headline",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "HubSpot Crawler",
+        "ua": "HubSpot Crawler 1.0 http://www.hubspot.com/",
+        "expect": {
+            "name": "HubSpot Crawler",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "HuggingFace-Bot",
+        "ua": "Mozilla/5.0 (compatible; HuggingFace-Bot/1.0; +https://huggingface.co/)",
+        "expect": {
+            "name": "HuggingFace-Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "iAskBot",
+        "ua": "Mozilla/5.0 AppleWebKit/605.1.15 (KHTML, like Gecko; compatible; iAskBot/1.0; +https://iask.ai/) Chrome/120.0.6099.119 Safari/605.1.15",
+        "expect": {
+            "name": "iAskBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "ImagesiftBot",
+        "ua": "Mozilla/5.0 (compatible; ImagesiftBot; +imagesift.com)",
+        "expect": {
+            "name": "ImagesiftBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Kagibot",
+        "ua": "Mozilla/5.0 (compatible; Kagibot/1.0; +https://kagi.com/bot)",
+        "expect": {
+            "name": "Kagibot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Kangaroo Bot",
+        "ua": "Mozilla/5.0 (compatible; Kangaroo Bot/1.0)",
+        "expect": {
+            "name": "Kangaroo Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "KimiBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; KimiBot/1.0; +https://www.kimi.com/policies/kimi-crawlers",
+        "expect": {
+            "name": "KimiBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Kimi-SearchBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; Kimi-SearchBot/1.0; +https://www.kimi.com/policies/kimi-crawlers",
+        "expect": {
+            "name": "Kimi-SearchBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "LinerBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; LinerBot/1.0; +https://docs.getliner.com/docs/linerbot)",
+        "expect": {
+            "name": "LinerBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Linespider",
+        "ua": "Mozilla/5.0 (compatible; Linespider/1.1; +https://lin.ee/4dwXkTH)",
+        "expect": {
+            "name": "Linespider",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "LinkedInBot",
+        "ua": "LinkedInBot/1.0 (compatible; Mozilla/5.0; Apache-HttpClient +http://www.linkedin.com)",
+        "expect": {
+            "name": "LinkedInBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "magpie-crawler",
+        "ua": "magpie-crawler/1.1 (robots-txt-checker; +http://www.brandwatch.net)",
+        "expect": {
+            "name": "magpie-crawler",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Marginalia Search",
+        "ua": "search.marginalia.nu",
+        "expect": {
+            "name": "marginalia",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Meta-ExternalAgent",
+        "ua": "meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)",
+        "expect": {
+            "name": "meta-externalagent",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Meta-ExternalAds",
+        "ua": "meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)",
+        "expect": {
+            "name": "meta-externalads",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Meta-WebIndexer",
+        "ua": "meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)",
+        "expect": {
+            "name": "meta-webindexer",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "MJ12bot",
+        "ua": "Mozilla/5.0 (compatible; MJ12bot/v1.4.8; http://mj12bot.com/)",
+        "expect": {
+            "name": "MJ12bot",
+            "version": "v1.4.8",
+            "major": "1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "MojeekBot",
+        "ua": "Mozilla/5.0 (compatible; MojeekBot/0.11; +https://www.mojeek.com/bot.html)",
+        "expect": {
+            "name": "MojeekBot",
+            "version": "0.11",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "msnbot",
+        "ua": "msnbot/2.0b (+http://search.msn.com/msnbot.htm)",
+        "expect": {
+            "name": "msnbot",
+            "version": "2.0b",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Omgili",
+        "ua": "omgili/0.5 +https://omgili.com",
+        "expect": {
+            "name": "omgili",
+            "version": "0.5",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Omgilibot",
+        "ua": "omgilibot/0.3 +http://www.omgili.com/Crawler.html",
+        "expect": {
+            "name": "omgilibot",
+            "version": "0.3",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "OnCrawl",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 8_3 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12F70 Safari/600.1.4 (compatible; OnCrawl Mobile/1.0; +http://www.oncrawl.com/)",
+        "expect": {
+            "name": "OnCrawl",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Onespot",
+        "ua": "Mozilla/5.0 (compatible; Onespot-ScraperBot/1.0; +https://www.onespot.com/identifying-traffic.html)",
+        "expect": {
+            "name": "Onespot-ScraperBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "OpenAI Search",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
+        "expect": {
+            "name": "OAI-SearchBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "PanguBot",
+        "ua": "Mozilla/5.0 (compatible; PanguBot/1.0)",
+        "expect": {
+            "name": "PanguBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "PerplexityBot",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)",
+        "expect": {
+            "name": "PerplexityBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "PetalBot",
+        "ua": "Mozilla/5.0 (compatible;PetalBot; +https://webmaster.petalsearch.com/site/petalbot) ",
+        "expect": {
+            "name": "PetalBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "PetalBot",
+        "ua": "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)",
+        "expect": {
+            "name": "PetalBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Proximic",
+        "ua": "Mozilla/5.0 (compatible; proximic; +https://www.comscore.com/Web-Crawler)",
+        "expect": {
+            "name": "proximic",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "QualifiedBot",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.6668.29 QualifiedBot/1.0 +https://www.qualified.com/legal/qualified-crawler-user-agent Safari/537.36",
+        "expect": {
+            "name": "QualifiedBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Qwantbot",
+        "ua": "Mozilla/5.0 (compatible; Qwantbot/1.0_12345; +https://help.qwant.com/bot/)",
+        "expect": {
+            "name": "Qwantbot",
+            "version": "1.0_12345",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Qwantbot",
+        "ua": "Mozilla/5.0 (compatible; Qwantbot-prod51071/1.0; +Qwantbot@qwant.com)",
+        "expect": {
+            "name": "Qwantbot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Qwantbot",
+        "ua": "Mozilla/5.0 (compatible; Qwantbot-news/2.0;  +https://help.qwant.com/bot/)",
+        "expect": {
+            "name": "Qwantbot-news",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Replicate-Bot",
+        "ua": "Mozilla/5.0 (compatible; Replicate-Bot/1.0; +https://replicate.com/)",
+        "expect": {
+            "name": "Replicate-Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "RunPod-Bot",
+        "ua": "Mozilla/5.0 (compatible; RunPod-Bot/1.0; +https://runpod.io/)",
+        "expect": {
+            "name": "RunPod-Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SBIntuitionsBot",
+        "ua": "Mozilla/5.0 (compatible; SBIntuitionsBot/0.1;+https://www.sbintuitions.co.jp/bot/)",
+        "expect": {
+            "name": "SBIntuitionsBot",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SeekportBot",
+        "ua": "Mozilla/5.0 (compatible; SeekportBot; +https://bot.seekport.com)",
+        "expect": {
+            "name": "SeekportBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SemrushBot",
+        "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
+        "expect": {
+            "name": "SemrushBot",
+            "version": "7",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SemrushBot for Backlink Audit tool",
+        "ua": "Mozilla/5.0 (compatible; SemrushBot-BA; +http://www.semrush.com/bot.html)",
+        "expect": {
+            "name": "SemrushBot-BA",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SemrushBot for On Page SEO Checker tool",
+        "ua": "Mozilla/5.0 (compatible; SemrushBot-SI/0.97; +http://www.semrush.com/bot.html)",
+        "expect": {
+            "name": "SemrushBot-SI",
+            "version": "0.97",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SemrushBot for ContentShake AI tool",
+        "ua": "Mozilla/5.0 (compatible; SemrushBot-OCOB/1; +https://www.semrush.com/bot/)",
+        "expect": {
+            "name": "SemrushBot-OCOB",
+            "version": "1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SemrushBot for SEO Writing Assistant tool",
+        "ua": "Mozilla/5.0 (compatible; SemrushBot-SWA/0.1; +http://www.semrush.com/bot.html)",
+        "expect": {
+            "name": "SemrushBot-SWA",
+            "version": "0.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SeznamBot",
+        "ua": "Mozilla/5.0 (compatible; SeznamBot/4.0-RC1; +http://napoveda.seznam.cz/seznambot-intro/)",
+        "expect": {
+            "name": "SeznamBot",
+            "version": "4.0-RC1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Siteimprove",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; SiteCheck-sitecrawl by Siteimprove.com; +https://siteimprove.com/bots) Chrome/[VERSION] Safari/537.36",
+        "expect": {
+            "name": "Siteimprove",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Sogou Pic Spider",
+        "ua": "Sogou Pic Spider/3.0( http://www.sogou.com/docs/help/webmasters.htm#07)",
+        "expect": {
+            "name": "Sogou Pic Spider",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Sogou web spider",
+        "ua": "Sogou web spider/4.0(+http://www.sogou.com/docs/help/webmasters.htm#07)",
+        "expect": {
+            "name": "Sogou web spider",
+            "version": "4.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Startpage",
+        "ua": "StartpagePrivateImageProxy/3.0 (https://www.startpage.com/; support@startpage.com) aiohttp.client/3.11.11",
+        "expect": {
+            "name": "StartpagePrivateImageProxy",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "SurdotlyBot",
+        "ua": "Mozilla/5.0 (compatible; SurdotlyBot/1.0; +http://sur.ly/bot.html)",
+        "expect": {
+            "name": "SurdotlyBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Swiftbot",
+        "ua": "Swiftbot/1.0 (swiftype.com)",
+        "expect": {
+            "name": "Swiftbot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Teoma",
+        "ua": "Mozilla/2.0 (compatible; Ask Jeeves/Teoma; +http://sp.ask.com/docs/about/tech_crawling.html)",
+        "expect": {
+            "name": "Teoma",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "TikTokSpider",
+        "ua": "Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; TikTokSpider; ttspider-feedback@tiktok.com)",
+        "expect": {
+            "name": "TikTokSpider",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Timpibot",
+        "ua": "Timpibot/0.8 (+http://www.timpi.io)",
+        "expect": {
+            "name": "Timpibot",
+            "version": "0.8",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Together-Bot",
+        "ua": "Mozilla/5.0 (compatible; Together-Bot/1.0; +https://together.ai/)",
+        "expect": {
+            "name": "Together-Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "TurnitinBot",
+        "ua": "TurnitinBot (https://turnitin.com/robot/crawlerinfo.html)",
+        "expect": {
+            "name": "TurnitinBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "TwinAgent",
+        "ua": "TwinAgent/1.0",
+        "expect": {
+            "name": "TwinAgent",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "xAI-Bot",
+        "ua": "Mozilla/5.0 (compatible; xAI-Bot/1.0; +https://x.ai/)",
+        "expect": {
+            "name": "xAI-Bot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "VelenPublicWebCrawler",
+        "ua": "Mozilla/5.0 (compatible; VelenPublicWebCrawler/1.0; +https://velen.io)",
+        "expect": {
+            "name": "VelenPublicWebCrawler",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "v0bot",
+        "ua": "v0bot",
+        "expect": {
+            "name": "v0bot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "webzio",
+        "ua": "webzio (+https://webz.io/bot.html)",
+        "expect": {
+            "name": "webzio",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Webzio-Extended",
+        "ua": "Mozilla/5.0 (compatible; Webzio-Extended/1.0; +https://www.webzio.com/bot.html)",
+        "expect": {
+            "name": "Webzio-Extended",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YaCy",
+        "ua": "yacybot (/global; amd64 FreeBSD 14.3-STABLE; java 19.0.2; Europe/en) https://yacy.net/bot.html",
+        "expect": {
+            "name": "yacybot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Yahoo! Japan",
+        "ua": "Y!J-BRW/1.0 (https://www.yahoo-help.jp/app/answers/detail/p/595/a_id/42716)",
+        "expect": {
+            "name": "Y!J-BRW",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Yahoo! Slurp",
+        "ua": "Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)  ",
+        "expect": {
+            "name": "Yahoo! Slurp",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexAccessibilityBot",
+        "ua": "Mozilla/5.0 (compatible; YandexAccessibilityBot/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexAccessibilityBot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexAdditionalBot",
+        "ua": "Mozilla/5.0 (compatible; YandexAdditionalBot/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexAdditionalBot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexAdNet",
+        "ua": "Mozilla/5.0 (compatible; YandexAdNet/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexAdNet",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexBlogs",
+        "ua": "Mozilla/5.0 (compatible; YandexBlogs/0.99; robot; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexBlogs",
+            "version": "0.99",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexBot",
+        "ua": "Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexBot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexBot MirrorDetector",
+        "ua": "Mozilla/5.0 (compatible; YandexBot/3.0; MirrorDetector; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexBot MirrorDetector",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexComBot",
+        "ua": "Mozilla/5.0 (compatible; YandexComBot/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexComBot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexFavicons",
+        "ua": "Mozilla/5.0 (compatible; YandexFavicons/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexFavicons",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexImageResizer",
+        "ua": "Mozilla/5.0 (compatible; YandexImageResizer/2.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexImageResizer",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexImages",
+        "ua": "Mozilla/5.0 (compatible; YandexImages/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexImages",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexMarket",
+        "ua": "Mozilla/5.0 (compatible; YandexMarket/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexMarket",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexMetrika",
+        "ua": "Mozilla/5.0 (compatible; YandexMetrika/2.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexMetrika",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexMedia",
+        "ua": "Mozilla/5.0 (compatible; YandexMedia/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexMedia",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexMobileBot",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 8_1 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12B411 Safari/600.1.4 (compatible; YandexMobileBot/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexMobileBot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexMobileScreenShotBot",
+        "ua": "Mozilla/5.0 (compatible; YandexMobileScreenShotBot/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexMobileScreenShotBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexNews",
+        "ua": "Mozilla/5.0 (compatible; YandexNews/4.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexNews",
+            "version": "4.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexOntoDB",
+        "ua": "Mozilla/5.0 (compatible; YandexOntoDB/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexOntoDB",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexOntoDBAPI",
+        "ua": "Mozilla/5.0 (compatible; YandexOntoDBAPI/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexOntoDBAPI",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexPartner",
+        "ua": "Mozilla/5.0 (compatible; YandexPartner/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexPartner",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexRCA",
+        "ua": "Mozilla/5.0 (compatible; YandexRCA/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexRCA",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexRenderResourcesBot",
+        "ua": "Mozilla/5.0 (compatible; YandexRenderResourcesBot/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexRenderResourcesBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexScreenshotBot",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.96 Safari/537.36 (compatible; YandexScreenshotBot/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexScreenshotBot",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexSpravBot",
+        "ua": "Mozilla/5.0 (compatible; YandexSpravBot/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexSpravBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexTracker",
+        "ua": "Mozilla/5.0 (compatible; YandexTracker/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexTracker",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexVertis",
+        "ua": "Mozilla/5.0 (compatible; YandexVertis/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexVertis",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexVerticals",
+        "ua": "Mozilla/5.0 (compatible; YandexVerticals/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexVerticals",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexVideo",
+        "ua": "Mozilla/5.0 (compatible; YandexVideo/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexVideo",
+            "version": "3.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexVideoParser",
+        "ua": "Mozilla/5.0 (compatible; YandexVideoParser/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexVideoParser",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YandexWebmaster",
+        "ua": "Mozilla/5.0 (compatible; YandexWebmaster/2.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexWebmaster",
+            "version": "2.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YepBot",
+        "ua": "Mozilla/5.0 (compatible; YepBot/1.0; +http://yep.com/yepbot/)",
+        "expect": {
+            "name": "YepBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "Yeti",
+        "ua": "Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)",
+        "expect": {
+            "name": "Yeti",
+            "version": "1.1",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YisouSpider",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.81 YisouSpider/5.0 Safari/537.36",
+        "expect": {
+            "name": "YisouSpider",
+            "version": "5.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YisouSpider",
+        "ua": "YisouSpider",
+        "expect": {
+            "name": "YisouSpider",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "YouBot",
+        "ua": "YouBot (+http://www.you.com)",
+        "expect": {
+            "name": "YouBot",
+            "version": null,
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "crawler",
+        "desc": "ZumBot",
+        "ua": "Mozilla/5.0 (compatible; ZumBot/1.0; http://help.zum.com/inquiry)",
+        "expect": {
+            "name": "ZumBot",
+            "version": "1.0",
+            "type": "crawler"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Airmail",
+        "ua": "Airmail 1.0 rv:148 (Macintosh; Mac OS X 10.8.3; en_BE)",
+        "expect": {
+            "name": "Airmail",
+            "version": "1.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Alpine",
+        "ua": "Alpine/2.21 (Linux; x86_64)",
+        "expect": {
+            "name": "Alpine",
+            "version": "2.21",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Android Mail (AOSP)",
+        "ua": "Android/9-email",
+        "expect": {
+            "name": "Android",
+            "version": "9-email",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Apple Mail",
+        "ua": "Mail/3826.500.181.1.5 CFNetwork/3826.500.111.1.1 Darwin/24.4.0",
+        "expect": {
+            "name": "Mail",
+            "version": "3826.500.181.1.5",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Aqua Mail",
+        "ua": "AquaMail/1.16.0-1081 (build: 101600003)",
+        "expect": {
+            "name": "AquaMail",
+            "version": "1.16.0-1081",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Balsa",
+        "ua": "Balsa/2.6.4",
+        "expect": {
+            "name": "Balsa",
+            "version": "2.6.4",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Barca",
+        "ua": "Barca/2.8 (Windows NT 5.1)",
+        "expect": {
+            "name": "Barca",
+            "version": "2.8",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "BlueMail",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) BlueMail/0.10.31 Chrome/61.0.3163.100 Electron/2.0.18 Safari/537.36",
+        "expect": {
+            "name": "BlueMail",
+            "version": "0.10.31",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "BlueMail (iOS)",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 12_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/16A405 BlueMail iOS",
+        "expect": {
+            "name": "BlueMail",
+            "version": "iOS",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Canary Mail",
+        "ua": "Canary/413 (Macintosh; OS X 14.2.1)",
+        "expect": {
+            "name": "Canary",
+            "version": "413",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Claws Mail",
+        "ua": "Claws Mail/3.17.5 (x86_64-pc-linux-gnu)",
+        "expect": {
+            "name": "Claws Mail",
+            "version": "3.17.5",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "DaumMail",
+        "ua": "DaumMobileApp (LG-KU5400; U; Android 2.3.7|10; ko-kr) DaumMail/1.0.8 ",
+        "expect": {
+            "name": "DaumMail",
+            "version": "1.0.8",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "eM Client",
+        "ua": "eMClient/9.2.2157.0",
+        "expect": {
+            "name": "eMClient",
+            "version": "9.2.2157.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Eudora OSE",
+        "ua": "Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.9.1.19) Gecko/20110420 Eudora/3.0.4",
+        "expect": {
+            "name": "Eudora",
+            "version": "3.0.4",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Evolution",
+        "ua": "Evolution/3.52.3",
+        "expect": {
+            "name": "Evolution",
+            "version": "3.52.3",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "FairEmail",
+        "ua": "FairEmail/1.2066 (Android 13; Pixel 7)",
+        "expect": {
+            "name": "FairEmail",
+            "version": "1.2066",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Foxmail",
+        "ua": "Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.110 Safari/537.36 foxmail/7.2.15.80",
+        "expect": {
+            "name": "foxmail",
+            "version": "7.2.15.80",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Geary",
+        "ua": "Geary/40.0 (Linux; x86_64)",
+        "expect": {
+            "name": "Geary",
+            "version": "40.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Gnus",
+        "ua": "Gnus/5.13 (Gnus v5.13) Emacs/24.3 (gnu/linux)",
+        "expect": {
+            "name": "Gnus",
+            "version": "5.13",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Horde IMP",
+        "ua": "Horde::IMP/6.2.27 (Linux)",
+        "expect": {
+            "name": "Horde::IMP",
+            "version": "6.2.27",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "IBM Notes",
+        "ua": "Lotus-Notes/8.5.3",
+        "expect": {
+            "name": "Lotus-Notes",
+            "version": "8.5.3",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "IncrediMail",
+        "ua": "IncrediMail/6.29.5126",
+        "expect": {
+            "name": "IncrediMail",
+            "version": "6.29.5126",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "K-9 Mail",
+        "ua": "K-9 Mail/5.600",
+        "expect": {
+            "name": "K-9 Mail",
+            "version": "5.600",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "KMail",
+        "ua": "KMail/4.14.10 (FreeBSD/12.0-CURRENT; KDE/4.14.10; amd64; ; )",
+        "expect": {
+            "name": "KMail",
+            "version": "4.14.10",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "KMail2",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/534.34 (KHTML, like Gecko) kmail2/5.7.3 Safari/534.34",
+        "expect": {
+            "name": "kmail2",
+            "version": "5.7.3",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Kontact",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/534.34 (KHTML, like Gecko) kontact/4.13.3 Safari/534.34",
+        "expect": {
+            "name": "kontact",
+            "version": "4.13.3",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Mailbird",
+        "ua": "Mailbird/2.9.0.0",
+        "expect": {
+            "name": "Mailbird",
+            "version": "2.9.0.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "MailMate",
+        "ua": "MailMate/5663 (Macintosh; Intel Mac OS X 10.15.7)",
+        "expect": {
+            "name": "MailMate",
+            "version": "5663",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Mailspring",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Mailspring/1.7.8 Chrome/69.0.3497.128 Electron/4.2.12 Safari/537.36",
+        "expect": {
+            "name": "Mailspring",
+            "version": "1.7.8",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Microsoft Outlook",
+        "ua": "Microsoft Office/16.0 (Windows NT 10.0; Microsoft Outlook 16.0.5431; Pro)",
+        "expect": {
+            "name": "Microsoft Outlook",
+            "version": "16.0.5431",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Microsoft Outlook for Mac",
+        "ua": "MacOutlook/14.7.1.161129 (Intel Mac OS X 10.9.6)",
+        "expect": {
+            "name": "MacOutlook",
+            "version": "14.7.1.161129",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Mutt",
+        "ua": "Mutt/1.5.21 (2010-09-15)",
+        "expect": {
+            "name": "Mutt",
+            "version": "1.5.21",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "NaverMailApp",
+        "ua": "NaverMailApp/2.1.23 (Android 10; SM-N960N)",
+        "expect": {
+            "name": "NaverMailApp",
+            "version": "2.1.23",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Newton Mail",
+        "ua": "Newton/10.0.52 (Android 10; K)",
+        "expect": {
+            "name": "Newton",
+            "version": "10.0.52",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Nine",
+        "ua": "Nine/4.5.3a",
+        "expect": {
+            "name": "Nine",
+            "version": "4.5.3a",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Nylas Mail",
+        "ua": "NylasMail/2.0.32 (Macintosh; OS X 10.12.6)",
+        "expect": {
+            "name": "NylasMail",
+            "version": "2.0.32",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Outlook Express",
+        "ua": "Outlook-Express/6.0 (MSIE 6.0; Windows NT 5.1; SV1)",
+        "expect": {
+            "name": "Outlook-Express",
+            "version": "6.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Pegasus Mail",
+        "ua": "Pegasus Mail/4.70",
+        "expect": {
+            "name": "Pegasus Mail",
+            "version": "4.70",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "PocoMail",
+        "ua": "PocoMail 4.8 (4320) - Licensed Version",
+        "expect": {
+            "name": "PocoMail",
+            "version": "4.8",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Polymail",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Polymail/2.3.12 Chrome/114.0.5735.134 Electron/25.2.0 Safari/537.36",
+        "expect": {
+            "name": "Polymail",
+            "version": "2.3.12",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Postbox",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.13; rv:60.0) Gecko/20100101 Postbox/7.0.26",
+        "expect": {
+            "name": "Postbox",
+            "version": "7.0.26",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "ProtonMail",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) ProtonMail/1.4.0 Chrome/122.0.6261.156 Electron/29.4.6 Safari/537.36",
+        "expect": {
+            "name": "ProtonMail",
+            "version": "1.4.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "ProtonMail Bridge",
+        "ua": "ProtonMail Bridge/3.8.2 (Macintosh; Intel Mac OS X 10_15_7)",
+        "expect": {
+            "name": "ProtonMail Bridge",
+            "version": "3.8.2",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "R2Mail2",
+        "ua": "R2Mail2/2.50 (Android)",
+        "expect": {
+            "name": "R2Mail2",
+            "version": "2.50",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "RainLoop",
+        "ua": "RainLoop/1.17.0",
+        "expect": {
+            "name": "RainLoop",
+            "version": "1.17.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Roundcube Webmail",
+        "ua": "Roundcube Webmail/1.6.0",
+        "expect": {
+            "name": "Roundcube Webmail",
+            "version": "1.6.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Samsung Email",
+        "ua": "SamsungEmail/6.1.80.12",
+        "expect": {
+            "name": "SamsungEmail",
+            "version": "6.1.80.12",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "SparkDesktop",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) SparkDesktop/3.0.30 Chrome/102.0.5005.63 Electron/19.0.4 Safari/537.36",
+        "expect": {
+            "name": "SparkDesktop",
+            "version": "3.0.30",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Sparrow",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/604.5.6 (KHTML, like Gecko) Sparrow/1043.1",
+        "expect": {
+            "name": "Sparrow",
+            "version": "1043.1",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Spicebird",
+        "ua": "Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.9.1.9pre) Gecko/20100216 Spicebird/0.8",
+        "expect": {
+            "name": "Spicebird",
+            "version": "0.8",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "SquirrelMail",
+        "ua": "SquirrelMail/1.4.23 [SVN]",
+        "expect": {
+            "name": "SquirrelMail",
+            "version": "1.4.23",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Sylpheed",
+        "ua": "Sylpheed/3.7.0 (MinGW32; Windows NT 6.1; x86_64)",
+        "expect": {
+            "name": "Sylpheed",
+            "version": "3.7.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "The Bat!",
+        "ua": "The Bat! 9.2.1",
+        "expect": {
+            "name": "The Bat!",
+            "version": "9.2.1",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Thunderbird",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:78.0) Gecko/20100101 Thunderbird/78.13.0",
+        "expect": {
+            "name": "Thunderbird",
+            "version": "78.13.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Trojita",
+        "ua": "Trojita/0.7",
+        "expect": {
+            "name": "Trojita",
+            "version": "0.7",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Turnpike",
+        "ua": "Turnpike/6.07-U",
+        "expect": {
+            "name": "Turnpike",
+            "version": "6.07-U",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Tuta Desktop (Tutanota)",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) tutanota-desktop/3.110.1 Chrome/110.0.5481.179 Electron/23.1.3 Safari/537.36",
+        "expect": {
+            "name": "tutanota-desktop",
+            "version": "3.110.1",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Wanderlust",
+        "ua": "Wanderlust/2.15.9 (Almost Unreal) SEMI/1.14.6 (Maruoka) FLIM/1.14.9 (Gojō) APEL/10.8 Emacs/23.1 (i486-pc-linux-gnu) MULE/6.0 (HANACHIRUSATO)",
+        "expect": {
+            "name": "Wanderlust",
+            "version": "2.15.9",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Windows Live Mail",
+        "ua": "Windows-Live-Mail/15.4.3508.1109",
+        "expect": {
+            "name": "Windows-Live-Mail",
+            "version": "15.4.3508.1109",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Yahoo! Mail (Android)",
+        "ua": "YahooMobile/1.0 (mail; 3.0.5.1311380); (Linux; U; Android 4.0.3; htc_runnymede Build/ICE_CREAM_SANDWICH_MR1);",
+        "expect": {
+            "name": "Yahoo Mail",
+            "version": "1.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Yahoo! Mail (Legacy)",
+        "ua": "YahooMobileMail/1.0 (Android Mail; 1.3.10) (supersonic;HTC;PC36100;2.3.5/GRJ90) ",
+        "expect": {
+            "name": "Yahoo Mail",
+            "version": "1.3.10",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Yahoo! Mail (iOS)",
+        "ua": "YahooMail/1.0 (iOS; 1.0.0; en_US)",
+        "expect": {
+            "name": "Yahoo Mail",
+            "version": "1.0",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Zimbra",
+        "ua": "Mozilla/5.0 (Windows; U; Windows NT 6.2; it; rv:1.9.2.19pre) Gecko/20110902 Prism zdesktop/7.2.8",
+        "expect": {
+            "name": "Zimbra",
+            "version": "7.2.8",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "Zimbra (Server)",
+        "ua": "Zimbra/9.0.0_GA_4138",
+        "expect": {
+            "name": "Zimbra",
+            "version": "9.0.0_GA_4138",
+            "type": "email"
+        }
+    },
+    {
+        "group": "email",
+        "desc": "ZohoMail",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) ZohoMail-Desktop/1.6.3 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36",
+        "expect": {
+            "name": "ZohoMail-Desktop",
+            "version": "1.6.3",
+            "type": "email"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Essential PH-1",
+        "ua": "Mozilla/5.0 (Linux; Android 9; PH-1 Build/PPR1.180905.036) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.86 Mobile Safari/537.36",
+        "expect": {
+            "type": "mobile",
+            "model": "PH-1",
+            "vendor": "Essential"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Gigaset Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 4.2.2; Gigaset QV830 Build/JDQ39) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "QV830",
+            "vendor": "Gigaset"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "RCA Voyager III Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; RCT6973W43 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "RCT6973W43",
+            "vendor": "RCA"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "RCA Voyager II Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 5.0; RCT6773W22B Build/LRX21M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "RCT6773W22B",
+            "vendor": "RCA"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Verizon Quanta Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; QMV7B Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "QMV7B",
+            "vendor": "Verizon"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Verizon Ellipsis 8 Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 5.1.1; QTAQZ3 Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "QTAQZ3",
+            "vendor": "Verizon"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Verizon Ellipsis 8HD Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; QTASUN1 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.81 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "QTASUN1",
+            "vendor": "Verizon"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Dell Venue 8 Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; Venue 8 3830 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "Venue 8 3830",
+            "vendor": "Dell"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Dell Venue 7 Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; Venue 7 3730 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "Venue 7 3730",
+            "vendor": "Dell"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Barnes & Noble Nook HD+ Tablet",
+        "ua": "Mozilla/5.0 (Linux; U; Android 4.1.2; en-us; Barnes & Noble Nook HD+ Build/JZO54K; CyanogenMod-10) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30",
+        "expect": {
+            "type": "tablet",
+            "model": "Nook HD+",
+            "vendor": "Barnes & Noble"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Barnes & Noble V400 Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 4.0.4; BNTV400 Build/IMM76L) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.111 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "V400",
+            "vendor": "Barnes & Noble"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "NuVision TM101A540N Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 5.1; TM101A540N Build/LMY47I; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/50.0.2661.86 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "TM101A540N",
+            "vendor": "NuVision"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE-Z431",
+        "ua": "ZTE-Z431/1.4.0 NetFront/4.2 QTV5.1 Profile/MIDP-2.1 Configuration/CLDC-1.1",
+        "expect": {
+            "type": "mobile",
+            "model": "Z431",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE",
+        "ua": "Mozilla/5.0 (Linux; U; Android 4.1.2; en-us; ZTE-Z740G Build/JZO54K) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30",
+        "expect": {
+            "type": "mobile",
+            "model": "Z740G",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE K Series Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0.1; K88 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "K88",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE Nubia Red Magic 3",
+        "ua": "Mozilla/5.0 (Linux; Android 9; NX629J Build/PKQ1.190321.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/66.0.3359.126 MQQBrowser/6.2 TBS/45016 Mobile Safari/537.36 MMWEBID/4064 MicroMessenger/7.0.10.1580(0x27000A34) Process/tools NetType/WIFI Language/zh_CN ABI/arm64",
+        "expect": {
+            "type": "mobile",
+            "model": "NX629J",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE Blade A5",
+        "ua": "Mozilla/5.0 (Linux; Android 9; ZTE Blade A5 2019) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.116 Mobile Safari/537.36",
+        "expect": {
+            "type": "mobile",
+            "model": "Blade A5 2019",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE BLADE V0730",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0; ZTE BLADE V0730) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.116 Mobile Safari/537.36",
+        "expect": {
+            "type": "mobile",
+            "model": "BLADE V0730",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "ZTE B2017G",
+        "ua": "Mozilla/5.0 (Linux; Android 7.1.1; ZTE B2017G) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.93 Mobile Safari/537.36",
+        "expect": {
+            "type": "mobile",
+            "model": "B2017G",
+            "vendor": "ZTE"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Swizz GEN610",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; GEN610 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.83 Mobile Safari/537.36",
+        "expect": {
+            "type": "mobile",
+            "model": "GEN610",
+            "vendor": "Swiss"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Swizz ZUR700",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; ZUR700 Build/KVT49L) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.96 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "ZUR700",
+            "vendor": "Swiss"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Zeki TB782b Tablet",
+        "ua": "Mozilla/5.0 (Linux; U; Android 4.0.4; en-US; TB782B Build/IMM76D) AppleWebKit/534.31 (KHTML, like Gecko) UCBrowser/9.0.2.299 U3/0.8.0 Mobile Safari/534.31",
+        "expect": {
+            "type": "mobile",
+            "model": "TB782B",
+            "vendor": null
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Dragon Touch Tablet",
+        "ua": "Mozilla/5.0 (Linux; Android 4.0.4; DT9138B Build/IMM76D) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/29.0.1547.72 Mobile Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "9138B",
+            "vendor": "Dragon Touch"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Insignia Tablet",
+        "ua": "Mozilla/5.0 (Linux; U; Android 6.0.1; NS-P08A7100 Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "NS-P08A7100",
+            "vendor": "Insignia"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Voice Xtreme V75",
+        "ua": "Mozilla/5.0 (Linux; U; Android 4.2.1; en-us; V75 Build/JOP40D) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30",
+        "expect": {
+            "type": "mobile",
+            "model": "V75",
+            "vendor": "Voice"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "LvTel V11",
+        "ua": "Mozilla/5.0 (Linux; Android 5.1.1; V11 Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/39.0.0.0 Safari/537.36",
+        "expect": {
+            "type": "mobile",
+            "model": "V11",
+            "vendor": "LvTel"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Envizen Tablet V100MD",
+        "ua": "Mozilla/5.0 (Linux; U; Android 4.1.1; en-us; V100MD Build/V100MD.20130816) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Safari/534.30",
+        "expect": {
+            "type": "tablet",
+            "model": "V100MD",
+            "vendor": "Envizen"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Rotor Tablet",
+        "ua": "mozilla/5.0 (linux; android 5.0.1; tu_1491 build/lrx22c) applewebkit/537.36 (khtml, like gecko) chrome/43.0.2357.93 safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "1491",
+            "vendor": "Rotor"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "MachSpeed Tablets",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; Trio 7.85 vQ Build/Trio_7.85_vQ) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/30.0.0.0 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "Trio 7.85 vQ",
+            "vendor": "MachSpeed"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Trinity Tablets",
+        "ua": "Mozilla/5.0 (Linux; Android 5.0.1; Trinity T101 Build/LRX22C) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.83 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "T101",
+            "vendor": "Trinity"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "NextBook Next7",
+        "ua": "Mozilla/5.0 (Linux; U; Android 4.0.4; en-us; Next7P12 Build/IMM76I) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Safari/534.30",
+        "expect": {
+            "type": "tablet",
+            "model": "Next7P12",
+            "vendor": "NextBook"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "NextBook Tablets",
+        "ua": "Mozilla/5.0 (Linux; Android 5.0; NXA8QC116 Build/LRX21V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "NXA8QC116",
+            "vendor": "NextBook"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Le Pan Tablets",
+        "ua": "Mozilla/5.0 (Linux; Android 4.2.2; Le Pan TC802A Build/JDQ39) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "TC802A",
+            "vendor": "Le Pan"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Le Pan Tablets",
+        "ua": "Mozilla/5.0 (Linux; Android 4.2.2; Le Pan TC802A Build/JDQ39) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "TC802A",
+            "vendor": "Le Pan"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "AT&T Radiant Core U304AA",
+        "ua": "Dalvik/2.1.0 (Linux; U; Android 9; U304AA Build/P00610)",
+        "expect": {
+            "type": "mobile",
+            "model": "U304AA",
+            "vendor": "AT&T"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Vodafone Smart Tab 4G",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.4; Vodafone Smart Tab 4G) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "Smart Tab 4G",
+            "vendor": "Vodafone"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "Vodafone Smart ultra 6",
+        "ua": "Mozilla/5.0 (Linux; Android 5.0.2; Vodafone Smart ultra 6 Build/LRX22G) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/44.0.2403.133 Mobile Safari/537.36",
+        "expect": {
+            "type": "tablet",
+            "model": "Smart ultra 6",
+            "vendor": "Vodafone"
+        }
+    },
+    {
+        "group": "extra-devices",
+        "desc": "4ife 4K Smart TV Box",
+        "ua": "Mozilla/5.0 (Linux; Android 4.4.2; 4ife 4K Smart TV Box Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/30.0.0.0 Safari/537.36 Vinebre",
+        "expect": {
+            "type": "smarttv",
+            "model": "4ife 4K",
+            "vendor": null
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "AhrefsSiteAudit",
+        "ua": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.128 Mobile Safari/537.36 (compatible; AhrefsSiteAudit/6.1; +http://ahrefs.com/robot/site-audit)",
+        "expect": {
+            "name": "AhrefsSiteAudit",
+            "version": "6.1",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Amzn-User",
+        "ua": " Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-User/0.1) Chrome/119.0.6045.214 Safari/537.36",
+        "expect": {
+            "name": "Amzn-User",
+            "version": "0.1",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Asana",
+        "ua": "Asana/1.4.0 WebsiteMetadataRetriever",
+        "expect": {
+            "name": "Asana",
+            "version": "1.4.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Better Uptime Bot",
+        "ua": "Better Uptime Bot Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36",
+        "expect": {
+            "name": "Better Uptime Bot",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "BingPreview",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/534+ (KHTML, like Gecko) BingPreview/1.0b",
+        "expect": {
+            "name": "BingPreview",
+            "version": "1.0b",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Bit.ly",
+        "ua": "bitlybot/3.0 (+http://bit.ly/)",
+        "expect": {
+            "name": "bitlybot",
+            "version": "3.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Blueno",
+        "ua": "facebookexternalhit/1.1 (compatible; Blueno/1.0; +http://naver.me/scrap)",
+        "expect": {
+            "name": "Blueno",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Bluesky",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Bluesky Cardyb/1.1; +mailto:support@bsky.app) Chrome/100.0.0.0 Safari/537.36",
+        "expect": {
+            "name": "Bluesky",
+            "version": "1.1",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "BufferLinkPreviewBot",
+        "ua": "BufferLinkPreviewBot/1.0 (+https://scraper.buffer.com/about/bots/link-preview-bot)",
+        "expect": {
+            "name": "BufferLinkPreviewBot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "ChatGPT-User",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",
+        "expect": {
+            "name": "ChatGPT-User",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Chrome-Lighthouse",
+        "ua": "Mozilla/5.0 (Linux; Android 7.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4590.2 Mobile Safari/537.36 Chrome-Lighthouse",
+        "expect": {
+            "name": "Lighthouse",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Claude-User",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)",
+        "expect": {
+            "name": "Claude-User",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Cohere-AI",
+        "ua": "Mozilla/5.0 (compatible; Cohere-AI/1.0; +https://cohere.com/)",
+        "expect": {
+            "name": "Cohere-AI",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Discordbot",
+        "ua": "Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)",
+        "expect": {
+            "name": "Discordbot",
+            "version": "2.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "DuckAssistBot",
+        "ua": "DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html)",
+        "expect": {
+            "name": "DuckAssistBot",
+            "version": "1.2",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Feedly",
+        "ua": "Feedly/1.0 (+http://www.feedly.com/fetcher.html; 1 subscribers; like FeedFetcher-Google)",
+        "expect": {
+            "name": "Feedly",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Feedly",
+        "ua": "FeedlyBot/1.0 (http://feedly.com)",
+        "expect": {
+            "name": "Feedly",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "FlipboardProxy",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.11; rv:49.0) Gecko/20100101 Firefox/49.0 (FlipboardProxy/1.2; +http://flipboard.com/browserproxy)",
+        "expect": {
+            "name": "FlipboardProxy",
+            "version": "1.2",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Gemini-Deep-Research",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Gemini-Deep-Research; +https://gemini.google/overview/deep-research/) Chrome/135.0.0.0 Safari/537.36",
+        "expect": {
+            "name": "Gemini-Deep-Research",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Docs",
+        "ua": "Mozilla/5.0 (compatible; GoogleDocs; apps-spreadsheets; +http://docs.google.com)",
+        "expect": {
+            "name": "GoogleDocs",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google FeedFetcher",
+        "ua": "FeedFetcher-Google; (+http://www.google.com/feedfetcher.html)",
+        "expect": {
+            "name": "FeedFetcher-Google",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Image Proxy",
+        "ua": "Mozilla/5.0 (Windows NT 5.1; rv:11.0) Gecko Firefox/11.0 (via ggpht.com GoogleImageProxy)",
+        "expect": {
+            "name": "GoogleImageProxy",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Read Aloud - Mobile agent",
+        "ua": "Mozilla/5.0 (Linux; Android 7.0; SM-G930V Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/59.0.3071.125 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+        "expect": {
+            "name": "Google-Read-Aloud",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Read Aloud - Desktop agent",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.118 Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+        "expect": {
+            "name": "Google-Read-Aloud",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Page Renderer",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36 Google-PageRenderer Google (+https://developers.google.com/+/web/snippet/) ",
+        "expect": {
+            "name": "Google-PageRenderer",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Publisher Center",
+        "ua": "GoogleProducer; (+https://developers.google.com/search/docs/crawling-indexing/google-producer)",
+        "expect": {
+            "name": "GoogleProducer",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Google Site Verifier",
+        "ua": "Mozilla/5.0 (compatible; Google-Site-Verification/1.0)",
+        "expect": {
+            "name": "Google-Site-Verification",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "HubSpot Page Fetcher",
+        "ua": "HubSpot Page Fetcher/1.0 http://www.hubspot.com/ web-crawlers@hubspot.com",
+        "expect": {
+            "name": "HubSpot Page Fetcher",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Iframely",
+        "ua": "Iframely/1.3.1 (+https://iframely.com/docs/about)",
+        "expect": {
+            "name": "Iframely",
+            "version": "1.3.1",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "kakaotalk-scrap",
+        "ua": "facebookexternalhit/1.1; kakaotalk-scrap/1.0; +https://devtalk.kakao.com/t/scrap/33984",
+        "expect": {
+            "name": "kakaotalk-scrap",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "KeybaseBot",
+        "ua": "Mozilla/5.0 (compatible; KeybaseBot; +https://keybase.io)",
+        "expect": {
+            "name": "KeybaseBot",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Kimi-User",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; Kimi-User/1.0; +https://www.kimi.com/policies/kimi-crawlers",
+        "expect": {
+            "name": "Kimi-User",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Meta-ExternalFetcher",
+        "ua": "meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)",
+        "expect": {
+            "name": "meta-externalfetcher",
+            "version": "1.1",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "MicrosoftPreview",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MicrosoftPreview/2.0; +https://aka.ms/MicrosoftPreview) Chrome/W.X.Y.Z Safari/537.36",
+        "expect": {
+            "name": "MicrosoftPreview",
+            "version": "2.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "MistralAI-User",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)",
+        "expect": {
+            "name": "MistralAI-User",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "NovaAct",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Agent-NovaAct/0.9",
+        "expect": {
+            "name": "NovaAct",
+            "version": "0.9",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Perplexity-User",
+        "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)",
+        "expect": {
+            "name": "Perplexity-User",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Pinterestbot",
+        "ua": "Mozilla/5.0 (compatible; Pinterestbot/1.0; +http://www.pinterest.com/bot.html)",
+        "expect": {
+            "name": "Pinterestbot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Rogerbot",
+        "ua": "Mozilla/5.0 (compatible; rogerBot/1.0; UrlCrawler; http://www.seomoz.org/dp/rogerbot)",
+        "expect": {
+            "name": "rogerBot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "SiteAuditBot",
+        "ua": "Mozilla/5.0 (compatible; SiteAuditBot/0.97; +http://www.semrush.com/bot.html)",
+        "expect": {
+            "name": "SiteAuditBot",
+            "version": "0.97",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Slack-ImgProxy",
+        "ua": "Slack-ImgProxy 0.19 (+https://api.slack.com/robots)",
+        "expect": {
+            "name": "Slack-ImgProxy",
+            "version": "0.19",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Slackbot",
+        "ua": "Slackbot 1.0 (+https://api.slack.com/robots)",
+        "expect": {
+            "name": "Slackbot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Slackbot-LinkExpanding",
+        "ua": "Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)",
+        "expect": {
+            "name": "Slackbot-LinkExpanding",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Snap URL Preview",
+        "ua": "Snap URL Preview Service; bot; snapchat; https://developers.snap.com/robots  ",
+        "expect": {
+            "name": "Snap URL Preview",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "SkypeUriPreview",
+        "ua": "Mozilla/5.0 (Windows NT 6.1; WOW64) SkypeUriPreview Preview/0.5 skype-url-preview@microsoft.com",
+        "expect": {
+            "name": "SkypeUriPreview",
+            "version": "0.5",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "TelegramBot",
+        "ua": "TelegramBot (like TwitterBot)",
+        "expect": {
+            "name": "TelegramBot",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Twitterbot",
+        "ua": "Twitterbot/1.0",
+        "expect": {
+            "name": "Twitterbot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "UptimeBot",
+        "ua": "UptimeBot/1.0 EU-1 (+https://uptime.bot/hello)",
+        "expect": {
+            "name": "UptimeBot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "UptimeRobot",
+        "ua": "Mozilla/5.0 (compatible; UptimeRobot/2.0; http://www.uptimerobot.com/)",
+        "expect": {
+            "name": "UptimeRobot",
+            "version": "2.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "vercel-favicon-bot",
+        "ua": "vercel-favicon-bot",
+        "expect": {
+            "name": "vercel-favicon-bot",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "vercel-screenshot-bot",
+        "ua": "vercel-screenshot-bot",
+        "expect": {
+            "name": "vercel-screenshot-bot",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Vercelbot",
+        "ua": "Vercelbot (+https://vercel.com)",
+        "expect": {
+            "name": "Vercelbot",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "vercelflags",
+        "ua": "vercelflags",
+        "expect": {
+            "name": "vercelflags",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "verceltracing",
+        "ua": "verceltracing",
+        "expect": {
+            "name": "verceltracing",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "VirusTotal",
+        "ua": "AppEngine-Google; (+http://code.google.com/appengine; appid: s~virustotalcloud)",
+        "expect": {
+            "name": "virustotal",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "WhatsApp",
+        "ua": "WhatsApp/2.23.20.0",
+        "expect": {
+            "name": "WhatsApp",
+            "version": "2.23.20.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "WARDBot",
+        "ua": "Mozilla/5.0 (compatible; WARDBot/1.0; http://ward.ai/robot)",
+        "expect": {
+            "name": "WARDBot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YaDirectFetcher",
+        "ua": "Mozilla/5.0 (compatible; YaDirectFetcher/1.0; Dyatel; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YaDirectFetcher",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexCalendar",
+        "ua": "Mozilla/5.0 (compatible; YandexCalendar/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexCalendar",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexDirect",
+        "ua": "Mozilla/5.0 (compatible; YandexDirect/3.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexDirect",
+            "version": "3.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexDirectDyn",
+        "ua": "Mozilla/5.0 (compatible; YandexDirectDyn/1.0; +http://yandex.com/bots",
+        "expect": {
+            "name": "YandexDirectDyn",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexForDomain",
+        "ua": "Mozilla/5.0 (compatible; YandexForDomain/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexForDomain",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexPagechecker",
+        "ua": "Mozilla/5.0 (compatible; YandexPagechecker/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexPagechecker",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexSearchShop",
+        "ua": "Mozilla/5.0 (compatible; YandexSearchShop/1.0; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexSearchShop",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexSitelinks",
+        "ua": "Mozilla/5.0 (compatible; YandexSitelinks; Dyatel; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexSitelinks",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "YandexUserproxy",
+        "ua": "Mozilla/5.0 (compatible; YandexUserproxy; robot; +http://yandex.com/bots)",
+        "expect": {
+            "name": "YandexUserproxy",
+            "version": null,
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "fetcher",
+        "desc": "Zoombot",
+        "ua": "Mozilla/5.0 (compatible; Zoombot/1.0; +https://zoom.us; crawler@domain.com)",
+        "expect": {
+            "name": "Zoombot",
+            "version": "1.0",
+            "type": "fetcher"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "ChatGPT on Mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.31313 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36",
+        "expect": {
+            "name": "ChatGPT",
+            "version": "26.513.31313",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Discord on Linux",
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.26 Chrome/108.0.5359.215 Electron/22.3.2 Safari/537.36",
+        "expect": {
+            "name": "discord",
+            "version": "0.0.26",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Discord on iPad",
+        "ua": "Discord/52.0 (iPad; iOS 14.4; Scale/2.00)",
+        "expect": {
+            "name": "Discord",
+            "version": "52.0",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Evernote on Windows",
+        "ua": "Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Evernote Windows/306387 (pt-PT, DDL); Windows/6.1.0 (Win32); Safari/537.36",
+        "expect": {
+            "name": "Evernote",
+            "version": null,
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Figma on Mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 11_4_0) AppleWebKit/537.36 (KHTML, like Gecko) Figma/99.0.0 Chrome/89.0.4389.128 Electron/12.0.9 Safari/537.36",
+        "expect": {
+            "name": "Figma",
+            "version": "99.0.0",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Flipboard on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 8.0.0; SM-A720F Build/R16NW; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/70.0.3538.110 Mobile Safari/537.36 Flipboard/4.1.13/4342,4.1.13.4342",
+        "expect": {
+            "name": "Flipboard",
+            "version": "4.1.13",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Mattermost on Mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_16_0) AppleWebKit/537.36 (KHTML, like Gecko) Mattermost/4.4.0 Chrome/76.0.3809.146 Electron/6.1.7 Safari/537.36",
+        "expect": {
+            "name": "Mattermost",
+            "version": "4.4.0",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Mattermost on iPad",
+        "ua": "Mattermost/1.49.1 (iPad; iOS 15.3.1; Scale/2.00)",
+        "expect": {
+            "name": "Mattermost",
+            "version": "1.49.1",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Microsoft Teams on Mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 11_3_1) AppleWebKit/537.36 (KHTML, like Gecko) Teams/1.8.00.3758 Chrome/126.0.6478.261 Electron/31.7.7 Safari/537.36",
+        "expect": {
+            "name": "Teams",
+            "version": "1.8.00.3758",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Microsoft Teams on iPad",
+        "ua": "Mozilla/5.0 (iPad; CPU OS 16_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 TeamsMobile-iOS",
+        "expect": {
+            "name": "Teams",
+            "version": null,
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Microsoft Teams on iPhone",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 TeamsMobile-iOS",
+        "expect": {
+            "name": "Teams",
+            "version": null,
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Microsoft Teams on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 8.1.0; SM-G610F Build/M1AJQ; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/87.0.4280.101 Mobile Safari/537.36 TeamsMobile-Android",
+        "expect": {
+            "name": "Teams",
+            "version": null,
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Notion on Mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Notion/2.0.23 Chrome/91.0.4472.164 Electron/13.6.9 Safari/537.36",
+        "expect": {
+            "name": "Notion",
+            "version": "2.0.23",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Postman on Mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Postman/9.29.0 Chrome/94.0.4606.81 Electron/15.5.7 Safari/537.36",
+        "expect": {
+            "name": "Postman",
+            "version": "9.29.0",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Rambox on mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_16_0) AppleWebKit/537.36 (KHTML, like Gecko) Rambox/0.7.7 Chrome/78.0.3904.130 Electron/7.2.4 Safari/537.36",
+        "expect": {
+            "name": "Rambox",
+            "version": "0.7.7",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Rocket.Chat on mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Rocket.Chat/3.8.16 Chrome/106.0.5249.199 Electron/21.3.3 Safari/537.36",
+        "expect": {
+            "name": "Rocket.Chat",
+            "version": "3.8.16",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Slack on mac",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Slack/4.39.90 Chrome/127.0.6533.72 Electron/13.1.9 Safari/537.36",
+        "expect": {
+            "name": "Slack",
+            "version": "4.39.90",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "TikTok Lite",
+        "ua": "Mozilla/5.0 (Linux; Android 8.0.0; SM-J400F Build/R16NW; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/68.0.3440.91 Mobile Safari/537.36 Channel/release AppName/ultralite app_version/27.2.3 Region/ID ByteLocale/id-ID ByteFullLocale/id-ID",
+        "expect": {
+            "name": "TikTok Lite",
+            "version": "27.2.3",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "VS Code on Windows",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.85.1 Chrome/114.0.5735.289 Electron/25.9.7 Safari/537.36",
+        "expect": {
+            "name": "VS Code",
+            "version": "1.85.1",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Yahoo! Japan on Android",
+        "ua": "Mozilla/5.0 (Linux; Android 13; SH-M20 Build/TKQ1.220915.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/132.0.6834.163 Mobile Safari/537.36 YJApp-ANDROID jp.co.yahoo.android.yjtop/3.187.0",
+        "expect": {
+            "name": "Yahoo! Japan",
+            "version": "3.187.0",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "inapp",
+        "desc": "Yahoo! Japan on iOS",
+        "ua": "Mozilla/5.0 (iPad; CPU OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 YJApp-IOS jp.co.yahoo.ipn.appli/4.131.0",
+        "expect": {
+            "name": "Yahoo! Japan",
+            "version": "4.131.0",
+            "type": "inapp"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "AdobeAIR",
+        "ua": "Mozilla/5.0 (Windows; U; en-US) AppleWebKit/533.19.4 (KHTML, like Gecko) AdobeAIR/3.1",
+        "expect": {
+            "name": "AdobeAIR",
+            "version": "3.1",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "aiohttp",
+        "ua": "Python/3.9 aiohttp/3.8.1",
+        "expect": {
+            "name": "aiohttp",
+            "version": "3.8.1",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Apache-HttpClient",
+        "ua": "Apache-HttpClient/4.5.14 (Java/17.0.12)",
+        "expect": {
+            "name": "Apache-HttpClient",
+            "version": "4.5.14",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Axios",
+        "ua": "axios/1.7.2",
+        "expect": {
+            "name": "axios",
+            "version": "1.7.2",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Bun",
+        "ua": "Bun/1.0.6",
+        "expect": {
+            "name": "Bun",
+            "version": "1.0.6",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Dart",
+        "ua": "Dart/3.5 (dart:io)",
+        "expect": {
+            "name": "Dart",
+            "version": "3.5",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Deno",
+        "ua": "Deno/2.1.7",
+        "expect": {
+            "name": "Deno",
+            "version": "2.1.7",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "go-http-client",
+        "ua": "go-http-client/1.1",
+        "expect": {
+            "name": "go-http-client",
+            "version": "1.1",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "got",
+        "ua": "got/9.6.0 (https://github.com/sindresorhus/got)",
+        "expect": {
+            "name": "got",
+            "version": "9.6.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "GuzzleHttp",
+        "ua": "GuzzleHttp/6.5.5 curl/7.70.0 PHP/7.4.22",
+        "expect": {
+            "name": "GuzzleHttp",
+            "version": "6.5.5",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "hackney",
+        "ua": "hackney/1.20.1",
+        "expect": {
+            "name": "hackney",
+            "version": "1.20.1",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "http.rb",
+        "ua": "http.rb/4.2.0",
+        "expect": {
+            "name": "http.rb",
+            "version": "4.2.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Java",
+        "ua": "Java/1.6.0_14",
+        "expect": {
+            "name": "Java",
+            "version": "1.6.0_14",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Java HTTPClient",
+        "ua": "Java-http-client/11.0.6",
+        "expect": {
+            "name": "Java-http-client",
+            "version": "11.0.6",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Jetty",
+        "ua": "Jetty/11.0.13",
+        "expect": {
+            "name": "Jetty",
+            "version": "11.0.13",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "jsdom",
+        "ua": "Mozilla/5.0 (unknown OS) AppleWebKit/537.36 (KHTML, like Gecko) jsdom/11.12.0",
+        "expect": {
+            "name": "jsdom",
+            "version": "11.12.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "libwww-perl",
+        "ua": "libwww-perl/6.05",
+        "expect": {
+            "name": "libwww-perl",
+            "version": "6.05",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "lua-resty-http",
+        "ua": "lua-resty-http/0.07 (Lua)",
+        "expect": {
+            "name": "lua-resty-http",
+            "version": "0.07",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Needle",
+        "ua": "Needle/3.2.0 (Node.js v18.14.2; win32 x64)",
+        "expect": {
+            "name": "Needle",
+            "version": "3.2.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Node.js",
+        "ua": "Node.js/22",
+        "expect": {
+            "name": "Node.js",
+            "version": "22",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "node-fetch",
+        "ua": "node-fetch/1.0 (+https://github.com/bitinn/node-fetch)",
+        "expect": {
+            "name": "node-fetch",
+            "version": "1.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Nutch",
+        "ua": "AliyunSecBot/Nutch-1.21-SNAPSHOT",
+        "expect": {
+            "name": "Nutch",
+            "version": "1.21-SNAPSHOT",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "ocaml-cohttp",
+        "ua": "ocaml-cohttp/1.2.00",
+        "expect": {
+            "name": "ocaml-cohttp",
+            "version": "1.2.00",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "OkHttp",
+        "ua": "okhttp/3.2.0",
+        "expect": {
+            "name": "okhttp",
+            "version": "3.2.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "PHPCrawl",
+        "ua": "phpcrawl",
+        "expect": {
+            "name": "phpcrawl",
+            "version": null,
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "PHP-SOAP",
+        "ua": "PHP-SOAP/7.4.33",
+        "expect": {
+            "name": "PHP-SOAP",
+            "version": "7.4.33",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "PostmanRuntime",
+        "ua": "PostmanRuntime/7.26.5",
+        "expect": {
+            "name": "PostmanRuntime",
+            "version": "7.26.5",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Python httpx",
+        "ua": "python-httpx/0.27.2",
+        "expect": {
+            "name": "python-httpx",
+            "version": "0.27.2",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Python urllib",
+        "ua": "Python-urllib/2.6",
+        "expect": {
+            "name": "Python-urllib",
+            "version": "2.6",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Python urllib3",
+        "ua": "python-urllib3/1.26.18",
+        "expect": {
+            "name": "python-urllib3",
+            "version": "1.26.18",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Python requests",
+        "ua": "python-requests/2.32",
+        "expect": {
+            "name": "python-requests",
+            "version": "2.32",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "rest-client",
+        "ua": "rest-client/2.1.0 (linux-gnu x86_64) ruby/2.7.2p137",
+        "expect": {
+            "name": "rest-client",
+            "version": "2.1.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "Scrapy",
+        "ua": "Scrapy/1.5.0 (+https://scrapy.org)",
+        "expect": {
+            "name": "Scrapy",
+            "version": "1.5.0",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "superagent",
+        "ua": "node-superagent/5.0.2",
+        "expect": {
+            "name": "node-superagent",
+            "version": "5.0.2",
+            "type": "library"
+        }
+    },
+    {
+        "group": "library",
+        "desc": "undici",
+        "ua": "undici",
+        "expect": {
+            "name": "undici",
+            "version": null,
+            "type": "library"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Coremedia",
+        "ua": "Apple Mac OS X v10.6.4 CoreMedia v1.0.0.10F2108",
+        "expect": {
+            "name": "CoreMedia",
+            "version": "1.0.0.10F2108",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "AppleCoreMedia",
+        "ua": "AppleCoreMedia/1.0.0.10A403 (iPad; U; CPU OS 6_0 like Mac OS X; it_it)",
+        "expect": {
+            "name": "AppleCoreMedia",
+            "version": "1.0.0.10A403",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "AppleTv",
+        "ua": "AppleTV/3.0.2 (Macintosh; Intel Mac OS X 10.4.7) AppleWebKit/528.18",
+        "expect": {
+            "name": "AppleTV",
+            "version": "3.0.2",
+            "major": "3",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Aqualung",
+        "ua": "Aqualung/R-1114",
+        "expect": {
+            "name": "Aqualung",
+            "version": "R-1114",
+            "major": "1114",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Ares",
+        "ua": "Ares 2.2.4.3048",
+        "expect": {
+            "name": "Ares",
+            "version": "2.2.4.3048",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Audacious",
+        "ua": "Audacious/3.2.2 neon/0.29.3",
+        "expect": {
+            "name": "Audacious",
+            "version": "3.2.2",
+            "major": "3",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "AudiMusicStream",
+        "ua": "AudiMusicStream/3020.130826151911",
+        "expect": {
+            "name": "AudiMusicStream",
+            "version": "3020.130826151911",
+            "major": "3020",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "BASS",
+        "ua": "BASS/2.4",
+        "expect": {
+            "name": "BASS",
+            "version": "2.4",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "BSPlayer",
+        "ua": "BSPlayer/2",
+        "expect": {
+            "name": "BSPlayer",
+            "version": "2",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Core",
+        "ua": "CORE/6.506.4.1",
+        "expect": {
+            "name": "CORE",
+            "version": "6.506.4.1",
+            "major": "6",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Clementine",
+        "ua": "Clementine 1.1",
+        "expect": {
+            "name": "Clementine",
+            "version": "1.1",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "NexPlayer",
+        "ua": "E97510d/ Player/NexPlayer 4.0",
+        "expect": {
+            "name": "NexPlayer",
+            "version": "4.0",
+            "major": "4",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "FLRP",
+        "ua": "FLRP/2.5 CFNetwork/609.1.4 Darwin/13.0.0",
+        "expect": {
+            "name": "Flip Player",
+            "version": "2.5",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "FStream",
+        "ua": "FStream",
+        "expect": {
+            "name": "FStream",
+            "version": null,
+            "major": null,
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "GStreamer",
+        "ua": "GStreamer souphttpsrc (compatible; LG NetCast.TV-2012) libsoup/2.34.2",
+        "expect": {
+            "name": "GStreamer",
+            "version": "2.34.2",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "GnomeMplayer",
+        "ua": "GnomeMplayer/1.0.2",
+        "expect": {
+            "name": "GnomeMplayer",
+            "version": "1.0.2",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "HTC Streaming Player",
+        "ua": "HTC Streaming Player htc_asia_wwe / 1.0 / endeavoru / 4.1.1",
+        "expect": {
+            "name": "HTC Streaming Player",
+            "version": "1.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "HTC One S",
+        "ua": "HTC_One_S/3.16.111.10",
+        "expect": {
+            "name": "HTC One S",
+            "version": "3.16.111.10",
+            "major": "3",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "LG Player",
+        "ua": "LG Player 1.0; Android",
+        "expect": {
+            "name": "LG Player",
+            "version": "1.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "NexPlayer",
+        "ua": "LG-P700/V10k-DEC-12-2012 Player/NexPlayer 4.0 for Android",
+        "expect": {
+            "name": "NexPlayer",
+            "version": "4.0",
+            "major": "4",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "LG Player",
+        "ua": "LGE400/V10b Player/LG Player 1.0",
+        "expect": {
+            "name": "LG Player",
+            "version": "1.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Lavf",
+        "ua": "Lavf52.111.0",
+        "expect": {
+            "name": "Lavf",
+            "version": "52.111.0",
+            "major": "52",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Lyssna",
+        "ua": "Lyssna/46 CFNetwork/609.1.4 Darwin/13.0.0",
+        "expect": {
+            "name": "Lyssna",
+            "version": "46",
+            "major": "46",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "MPlayer",
+        "ua": "MPlayer 1.1-4.2.1",
+        "expect": {
+            "name": "MPlayer",
+            "version": "1.1-4.2.1",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "MPlayer SVN",
+        "ua": "MPlayer SVN-r33713-4.6.1",
+        "expect": {
+            "name": "MPlayer",
+            "version": "r33713-4.6.1",
+            "major": "337134",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "MPlayer ubuntu",
+        "ua": "MPlayer svn r34540 (Ubuntu), built with gcc-4.6",
+        "expect": {
+            "name": "MPlayer",
+            "version": "svn",
+            "major": "",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "MoC",
+        "ua": "Music On Console/2.5.0-beta1",
+        "expect": {
+            "name": "Music On Console",
+            "version": "2.5.0-beta1",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "MPD",
+        "ua": "Music Player Daemon 0.17.4",
+        "expect": {
+            "name": "Music Player Daemon",
+            "version": "0.17.4",
+            "major": "0",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "NSPlayer",
+        "ua": "NSPlayer/11.0.5358.4827 WMFSDK/11.0",
+        "expect": {
+            "name": "NSPlayer",
+            "version": "11.0.5358.4827",
+            "major": "11",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Nero Home",
+        "ua": "Nero Home/1.5.3.0 (compatible; Nero AG; Nero Home 1.5.3.0)",
+        "expect": {
+            "name": "Nero Home",
+            "version": "1.5.3.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "NexPlayer",
+        "ua": "NexPlayer 4.0 for Android( stagefright alternative )",
+        "expect": {
+            "name": "NexPlayer",
+            "version": "4.0",
+            "major": "4",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Nokia3xx",
+        "ua": "Nokia303/14.87 CLDC-1.1",
+        "expect": {
+            "name": "Nokia303",
+            "version": "14.87",
+            "major": "14",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "MPlayer SVN Sherpya",
+        "ua": "MPlayer Sherpya-SVN-r33124-4.2.5",
+        "expect": {
+            "name": "MPlayer",
+            "version": "r33124-4.2.5",
+            "major": "331244",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Philips Songbird",
+        "ua": "NotMoz/5.0 (Windows; U; Windows NT 5.1; it; rv:1.9.2.3) Gecko/20101207 Philips-Songbird/5.4.1980 Songbird/1.9.4 (20110302030555)",
+        "expect": {
+            "name": "Songbird",
+            "version": "1.9.4",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Ossproxy",
+        "ua": "OSSProxy 1.3.336.320 (Build 336.320 Win32 en-us)(Aug 16 2013 17:38:43)",
+        "expect": {
+            "name": "OSSProxy",
+            "version": "1.3.336.320",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Winamp3",
+        "ua": "Nullsoft Winamp3 version 3.0 (compatible)",
+        "expect": {
+            "name": "Winamp",
+            "version": "3.0",
+            "major": "3",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "PSP",
+        "ua": "PSP-InternetRadioPlayer/1.00",
+        "expect": {
+            "name": "PSP-InternetRadioPlayer",
+            "version": "1.00",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "urllib",
+        "ua": "Python-urllib/2.7",
+        "expect": {
+            "name": null,
+            "version": null,
+            "major": null,
+            "type": null
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "QuickTime",
+        "ua": "QuickTime/7.5.6 (qtver=7.5.6;cpu=IA32;os=Mac 10.5.8)",
+        "expect": {
+            "name": "QuickTime",
+            "version": "7.5.6",
+            "major": "7",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "RMA",
+        "ua": "RMA/1.0 (compatible; RealMedia)",
+        "expect": {
+            "name": "RMA",
+            "version": "1.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "RadioApp",
+        "ua": "RadioApp/1.0 CFNetwork/609.1.4 Darwin/11.4.2",
+        "expect": {
+            "name": "RadioApp",
+            "version": "1.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "RadioClientApplication",
+        "ua": "RadioClientApplication/20 CFNetwork/609.1.4 Darwin/13.0.0",
+        "expect": {
+            "name": "RadioClientApplication",
+            "version": "20",
+            "major": "20",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "stagefright",
+        "ua": "Samsung GT-I9070 stagefright/1.1 (Linux;Android 2.3.6)",
+        "expect": {
+            "name": null,
+            "version": null,
+            "major": null,
+            "type": null
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Soundtap",
+        "ua": "Soundtap/1.2.4 CFNetwork/672.0.2 Darwin/14.0.0",
+        "expect": {
+            "name": "Soundtap",
+            "version": "1.2.4",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Streamium",
+        "ua": "Streamium/1.0",
+        "expect": {
+            "name": "Streamium",
+            "version": "1.0",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Totem",
+        "ua": "Totem/3.0.1",
+        "expect": {
+            "name": "Totem",
+            "version": "3.0.1",
+            "major": "3",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "VLC",
+        "ua": "VLC media player - version 0.8.6c Janus - (c) 1996-2007 the VideoLAN team",
+        "expect": {
+            "name": "VLC",
+            "version": "0.8.6c",
+            "major": "0",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "VLC",
+        "ua": "VLC/2.0.0 LibVLC/2.0.0",
+        "expect": {
+            "name": "VLC",
+            "version": "2.0.0",
+            "major": "2",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Videos",
+        "ua": "Videos/3.8.2",
+        "expect": {
+            "name": "Videos",
+            "version": "3.8.2",
+            "major": "3",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Winamp",
+        "ua": "Winamp 2.81",
+        "expect": {
+            "name": "Winamp",
+            "version": null,
+            "major": null,
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Winamp",
+        "ua": "WinampMPEG/2.00",
+        "expect": {
+            "name": "Winamp",
+            "version": null,
+            "major": null,
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "Windows Media Player",
+        "ua": "Windows-Media-Player/10.00.00.4019",
+        "expect": {
+            "name": "Windows Media Player",
+            "version": "10.00.00.4019",
+            "major": "10",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "XBMC",
+        "ua": "XBMC/12.0 Git:20130127-fb595f2 (Windows NT 6.1;WOW64;Win64;x64; http://www.xbmc.org)",
+        "expect": {
+            "name": "XBMC",
+            "version": "12.0",
+            "major": "12",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "rad.io",
+        "ua": "rad.io 1.18.1 rv:593 (iPhone 4S; iPhone OS 7.0.4; it_IT)",
+        "expect": {
+            "name": "rad.io",
+            "version": "1.18.1",
+            "major": "1",
+            "type": "mediaplayer"
+        }
+    },
+    {
+        "group": "mediaplayer",
+        "desc": "BE-Test",
+        "ua": "APP-BE Test/1.0 (iPad; Apple; CPU iPhone OS 7_0_2 like Mac OS X)",
+        "expect": {
+            "name": null,
+            "version": null,
+            "major": null,
+            "type": null
+        }
+    },
+    {
+        "group": "vehicle",
+        "desc": "BMW",
+        "ua": "Mozilla/5.0 (Linux; Android 9; AFTLBT962E2) AppleWebKit/537.36 (KHTML, like Gecko) Silk/118.3.1 like Chrome/118.0.5993.155 Safari/537.36",
+        "expect": {
+            "vendor": "BMW",
+            "model": null,
+            "type": null
+        }
+    },
+    {
+        "group": "vehicle",
+        "desc": "BYD",
+        "ua": "Mozilla/5.0 (Linux; Android 10; DiLink3.0 For BYD AUTO Build/QKQ1.200816.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/74.0.3729.186 Safari/537.36",
+        "expect": {
+            "vendor": "BYD",
+            "model": null,
+            "type": null
+        }
+    },
+    {
+        "group": "vehicle",
+        "desc": "Jeep",
+        "ua": "Mozilla/5.0 (Linux; Android 9; AFTLFT962X3) AppleWebKit/537.36 (KHTML, like Gecko) Silk/124.5.2 like Chrome/124.0.6367.248 Safari/537.36",
+        "expect": {
+            "vendor": "Jeep",
+            "model": "Wagooner",
+            "type": null
+        }
+    },
+    {
+        "group": "vehicle",
+        "desc": "Rivian",
+        "ua": "Dalvik/2.1.0 (Linux; U; Android 10; Rivian R1T Build/QQ3A.200605.002)",
+        "expect": {
+            "vendor": "Rivian",
+            "model": "R1T",
+            "type": null
+        }
+    },
+    {
+        "group": "vehicle",
+        "desc": "Tesla",
+        "ua": "Mozilla/5.0 (X11; GNU/Linux) AppleWebKit/537.36 (KHTML, like Gecko) Chromium/79.0.3945.130 Chrome/79.0.3945.130 Safari/537.36 Tesla/2020.36.16-3e9e4e8dd287",
+        "expect": {
+            "vendor": "Tesla",
+            "model": null,
+            "type": "embedded"
+        }
+    },
+    {
+        "group": "vehicle",
+        "desc": "Volvo",
+        "ua": "Mozilla/5.0 (VCC; 1.0; like Gecko) NetFront/4.2",
+        "expect": {
+            "vendor": "Volvo",
+            "model": null,
+            "type": null
+        }
+    }
+]
