@@ -35,6 +35,27 @@ require 'vendor/autoload.php';
 
 use Extead\UAParser\UAParser;
 
+$parser = new UAParser(
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
+    . 'AppleWebKit/537.36 (KHTML, like Gecko) '
+    . 'Chrome/130.0.0.0 Safari/537.36'
+);
+
+$result = $parser->getResult();
+echo $result['browser']['name'];    // Chrome
+echo $result['browser']['version']; // 130.0.0.0
+echo $result['os']['name'];         // Windows
+```
+
+To parse headers including Client Hints:
+
+```php
+<?php
+
+require 'vendor/autoload.php';
+
+use Extead\UAParser\UAParser;
+
 $parser = UAParser::fromHeaders([
     'User-Agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
         . '(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36',
@@ -76,12 +97,22 @@ Custom extensions accept pairs of PCRE pattern lists and capture mappings.
 Only load rules from trusted code.
 
 ```php
+<?php
+
+require 'vendor/autoload.php';
+
+use Extead\UAParser\UAParser;
+
+$parser = new UAParser('ExampleApp/1.2');
 $parser->useExtension([
     'browser' => [
         ['~ExampleApp/([0-9.]+)~'],
         ['version', ['name', 'Example App']],
     ],
 ]);
+
+echo $parser->getBrowser()['name'];    // Example App
+echo $parser->getBrowser()['version']; // 1.2
 ```
 
 ## Migrating from 1.x
